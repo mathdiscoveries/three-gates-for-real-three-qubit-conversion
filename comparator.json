@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Arxiv220103724Preparation3Qubit.real_line_conversion",
+    "Arxiv220103724Preparation3Qubit.ordered_conversion",
+    "Arxiv220103724Preparation3Qubit.spectral_criteria",
+    "Arxiv220103724Preparation3Qubit.distance_three_region",
+    "Arxiv220103724Preparation3Qubit.distance_two_region",
+    "Arxiv220103724Preparation3Qubit.zero_criterion",
+    "Arxiv220103724Preparation3Qubit.one_criterion",
+    "Arxiv220103724Preparation3Qubit.affine_traces",
+    "Arxiv220103724Preparation3Qubit.two_criteria",
+    "Arxiv220103724Preparation3Qubit.scalar_reduction",
+    "Arxiv220103724Preparation3Qubit.finite_root_test",
+    "Arxiv220103724Preparation3Qubit.first_success",
+    "Arxiv220103724Preparation3Qubit.preparation_words"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

@@ -1,0 +1,516 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.Bits",
+      "type": "Type",
+      "value": "Fin 2 × Fin 2 × Fin 2"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.Branches",
+      "type": "Type",
+      "value": "List (List (Arxiv220103724Preparation3Qubit.TestPoly × Bool))"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.Edge3",
+      "type": "Type",
+      "value": "Fin 3"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.J",
+      "type": "Arxiv220103724Preparation3Qubit.Mat2",
+      "value": "!![0, -1; 1, 0]"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.Line3",
+      "type": "Type",
+      "value": "Equiv.Perm (Fin 3)"
+    },
+    {
+      "equations": [
+        {
+          "name": "Arxiv220103724Preparation3Qubit.Line3.edges.eq_1",
+          "statement": "∀ (l : Arxiv220103724Preparation3Qubit.Line3), l.edges = [(l : Fin 3 → Fin 3) 0, (l : Fin 3 → Fin 3) 2]"
+        }
+      ],
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.Line3.edges",
+      "type": "Arxiv220103724Preparation3Qubit.Line3 → List Arxiv220103724Preparation3Qubit.Edge3",
+      "value": "fun (l : Arxiv220103724Preparation3Qubit.Line3) => [l 0, l 2]",
+      "value_typed": "fun (l : Arxiv220103724Preparation3Qubit.Line3) => [(l : Fin 3 → Fin 3) 0, (l : Fin 3 → Fin 3) 2]"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.Mat2",
+      "type": "Type",
+      "value": "Matrix (Fin 2) (Fin 2) ℝ"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.Mat4",
+      "type": "Type",
+      "value": "Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℝ"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.RealUnit3",
+      "type": "Type",
+      "value": "{ x : Arxiv220103724Preparation3Qubit.Tensor3 // ∑ b : Arxiv220103724Preparation3Qubit.Bits, x b ^ 2 = 1 }"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.Tensor3",
+      "type": "Type",
+      "value": "Arxiv220103724Preparation3Qubit.Bits → ℝ"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.TestPoly",
+      "type": "Type",
+      "value": "MvPolynomial (Option (Bool × Arxiv220103724Preparation3Qubit.Bits)) ℚ"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.Triple",
+      "type": "Type",
+      "value": "Arxiv220103724Preparation3Qubit.Edge3 × Arxiv220103724Preparation3Qubit.Edge3 × Arxiv220103724Preparation3Qubit.Edge3"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.Vec2",
+      "type": "Type",
+      "value": "Fin 2 → ℝ"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.accepts",
+      "type": "Arxiv220103724Preparation3Qubit.Tensor3 → Arxiv220103724Preparation3Qubit.Tensor3 → ℕ → Prop",
+      "value": "fun (x y : Arxiv220103724Preparation3Qubit.Tensor3) (n : ℕ) =>\n  n = 0 ∧ Arxiv220103724Preparation3Qubit.zeroTest x y ∨\n    (n = 1 ∧ ∃ (l : Arxiv220103724Preparation3Qubit.Line3), Arxiv220103724Preparation3Qubit.oneTest l x y) ∨\n      n = 2 ∧\n        ∃ (l : Arxiv220103724Preparation3Qubit.Line3),\n          Arxiv220103724Preparation3Qubit.radius l x = Arxiv220103724Preparation3Qubit.radius l y ∨\n            Arxiv220103724Preparation3Qubit.distinctTest l x y"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.admissible",
+      "type": "Arxiv220103724Preparation3Qubit.Line3 →\n  Arxiv220103724Preparation3Qubit.Tensor3 →\n    Arxiv220103724Preparation3Qubit.Tensor3 →\n      Arxiv220103724Preparation3Qubit.Vec2 → Arxiv220103724Preparation3Qubit.Vec2 → Prop",
+      "value": "fun (l : Arxiv220103724Preparation3Qubit.Line3) (x y : Arxiv220103724Preparation3Qubit.Tensor3)\n    (n m : Arxiv220103724Preparation3Qubit.Vec2) =>\n  n ⬝ᵥ n = 1 ∧\n    m ⬝ᵥ m = 1 ∧\n      (Arxiv220103724Preparation3Qubit.marginal l x ⬝ᵥ n) ^ 2 +\n          (Matrix.mulVec Arxiv220103724Preparation3Qubit.J n ⬝ᵥ\n              Matrix.mulVec (Arxiv220103724Preparation3Qubit.joint l x) m) ^\n            2 =\n        Arxiv220103724Preparation3Qubit.radius l y ^ 2"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.axis",
+      "type": "ℝ → Arxiv220103724Preparation3Qubit.Vec2",
+      "value": "fun (t : ℝ) => ![Real.cos (2 * t), -Real.sin (2 * t)]"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.bitAt",
+      "type": "Arxiv220103724Preparation3Qubit.Bits → Fin 3 → Fin 2",
+      "value": "fun (b : Arxiv220103724Preparation3Qubit.Bits) (i : Fin 3) => ![b.2.2, b.2.1, b.1] i"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.costIs",
+      "type": "Arxiv220103724Preparation3Qubit.Tensor3 → Arxiv220103724Preparation3Qubit.Tensor3 → ℕ → Prop",
+      "value": "fun (x y : Arxiv220103724Preparation3Qubit.Tensor3) (n : ℕ) =>\n  (∃ (w : List Arxiv220103724Preparation3Qubit.Edge3),\n      w.length = n ∧ Arxiv220103724Preparation3Qubit.ryConverts w x y) ∧\n    ∀ (w : List Arxiv220103724Preparation3Qubit.Edge3), Arxiv220103724Preparation3Qubit.ryConverts w x y → n ≤ w.length"
+    },
+    {
+      "equations": [
+        {
+          "name": "Arxiv220103724Preparation3Qubit.cz.eq_1",
+          "statement": "∀ (e : Arxiv220103724Preparation3Qubit.Edge3) (x : Arxiv220103724Preparation3Qubit.Tensor3) (b : Arxiv220103724Preparation3Qubit.Bits), Arxiv220103724Preparation3Qubit.cz e x b = if Arxiv220103724Preparation3Qubit.bitAt b (e + 1) = 1 ∧ Arxiv220103724Preparation3Qubit.bitAt b (e + 2) = 1 then -x b else x b"
+        }
+      ],
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.cz",
+      "type": "Arxiv220103724Preparation3Qubit.Edge3 →\n  Arxiv220103724Preparation3Qubit.Tensor3 → Arxiv220103724Preparation3Qubit.Tensor3",
+      "value": "fun (e : Arxiv220103724Preparation3Qubit.Edge3) (x : Arxiv220103724Preparation3Qubit.Tensor3)\n    (b : Arxiv220103724Preparation3Qubit.Bits) =>\n  if Arxiv220103724Preparation3Qubit.bitAt b (e + 1) = 1 ∧ Arxiv220103724Preparation3Qubit.bitAt b (e + 2) = 1 then -x b\n  else x b"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.distinctTest",
+      "type": "Arxiv220103724Preparation3Qubit.Line3 →\n  Arxiv220103724Preparation3Qubit.Tensor3 → Arxiv220103724Preparation3Qubit.Tensor3 → Prop",
+      "value": "fun (l : Arxiv220103724Preparation3Qubit.Line3) (x y : Arxiv220103724Preparation3Qubit.Tensor3) =>\n  ∃ (s : ℝ) (t : ℝ),\n    Arxiv220103724Preparation3Qubit.admissible l x y (Arxiv220103724Preparation3Qubit.axis s)\n        (Arxiv220103724Preparation3Qubit.axis t) ∧\n      Arxiv220103724Preparation3Qubit.oneTest l\n        (Arxiv220103724Preparation3Qubit.cz (l 0)\n          (Arxiv220103724Preparation3Qubit.onBit (l 2) (Arxiv220103724Preparation3Qubit.rot s)\n            (Arxiv220103724Preparation3Qubit.onBit (l 1) (Arxiv220103724Preparation3Qubit.rot t) x)))\n        y",
+      "value_typed": "fun (l : Arxiv220103724Preparation3Qubit.Line3) (x y : Arxiv220103724Preparation3Qubit.Tensor3) =>\n  ∃ (s : ℝ) (t : ℝ),\n    Arxiv220103724Preparation3Qubit.admissible l x y (Arxiv220103724Preparation3Qubit.axis s)\n        (Arxiv220103724Preparation3Qubit.axis t) ∧\n      Arxiv220103724Preparation3Qubit.oneTest l\n        (Arxiv220103724Preparation3Qubit.cz ((l : Fin 3 → Fin 3) 0)\n          (Arxiv220103724Preparation3Qubit.onBit ((l : Fin 3 → Fin 3) 2) (Arxiv220103724Preparation3Qubit.rot s)\n            (Arxiv220103724Preparation3Qubit.onBit ((l : Fin 3 → Fin 3) 1) (Arxiv220103724Preparation3Qubit.rot t) x)))\n        y"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.frame",
+      "type": "Arxiv220103724Preparation3Qubit.Line3 →\n  Arxiv220103724Preparation3Qubit.Tensor3 → Arxiv220103724Preparation3Qubit.Mat4 → Prop",
+      "value": "fun (l : Arxiv220103724Preparation3Qubit.Line3) (x : Arxiv220103724Preparation3Qubit.Tensor3)\n    (H : Arxiv220103724Preparation3Qubit.Mat4) =>\n  Arxiv220103724Preparation3Qubit.oriented H ∧\n    ∃ (t : ℝ),\n      ∀ (i : Fin 2 × Fin 2) (j : Fin 2),\n        (Arxiv220103724Preparation3Qubit.slices l x * Arxiv220103724Preparation3Qubit.rot t) i j =\n          H i (0, j) *\n            √((1 +\n                  if j = 0 then Arxiv220103724Preparation3Qubit.radius l x\n                  else -Arxiv220103724Preparation3Qubit.radius l x) /\n                2)"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.joint",
+      "type": "Arxiv220103724Preparation3Qubit.Line3 → Arxiv220103724Preparation3Qubit.Tensor3 → Arxiv220103724Preparation3Qubit.Mat2",
+      "value": "fun (l : Arxiv220103724Preparation3Qubit.Line3) (x : Arxiv220103724Preparation3Qubit.Tensor3) =>\n  Matrix.of fun (i j : Fin 2) =>\n    x ⬝ᵥ\n      Arxiv220103724Preparation3Qubit.onBit (l 2) (Arxiv220103724Preparation3Qubit.spin i)\n        (Arxiv220103724Preparation3Qubit.onBit (l 1) (Arxiv220103724Preparation3Qubit.spin j) x)",
+      "value_typed": "fun (l : Arxiv220103724Preparation3Qubit.Line3) (x : Arxiv220103724Preparation3Qubit.Tensor3) =>\n  (Matrix.of : (Fin 2 → Fin 2 → ℝ) → Matrix (Fin 2) (Fin 2) ℝ) fun (i j : Fin 2) =>\n    x ⬝ᵥ\n      Arxiv220103724Preparation3Qubit.onBit ((l : Fin 3 → Fin 3) 2) (Arxiv220103724Preparation3Qubit.spin i)\n        (Arxiv220103724Preparation3Qubit.onBit ((l : Fin 3 → Fin 3) 1) (Arxiv220103724Preparation3Qubit.spin j) x)"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.ket000Real",
+      "type": "Arxiv220103724Preparation3Qubit.Tensor3",
+      "value": "fun (b : Arxiv220103724Preparation3Qubit.Bits) => if b = (0, 0, 0) then 1 else 0"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.layer",
+      "type": "(Fin 3 → ℝ) → Arxiv220103724Preparation3Qubit.Tensor3 → Arxiv220103724Preparation3Qubit.Tensor3",
+      "value": "fun (t : Fin 3 → ℝ) (x : Arxiv220103724Preparation3Qubit.Tensor3) =>\n  Arxiv220103724Preparation3Qubit.onBit 2 (Arxiv220103724Preparation3Qubit.rot (t 2))\n    (Arxiv220103724Preparation3Qubit.onBit 1 (Arxiv220103724Preparation3Qubit.rot (t 1))\n      (Arxiv220103724Preparation3Qubit.onBit 0 (Arxiv220103724Preparation3Qubit.rot (t 0)) x))"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.marginal",
+      "type": "Arxiv220103724Preparation3Qubit.Line3 → Arxiv220103724Preparation3Qubit.Tensor3 → Arxiv220103724Preparation3Qubit.Vec2",
+      "value": "fun (l : Arxiv220103724Preparation3Qubit.Line3) (x : Arxiv220103724Preparation3Qubit.Tensor3) (i : Fin 2) =>\n  x ⬝ᵥ Arxiv220103724Preparation3Qubit.onBit (l 2) (Arxiv220103724Preparation3Qubit.spin i) x",
+      "value_typed": "fun (l : Arxiv220103724Preparation3Qubit.Line3) (x : Arxiv220103724Preparation3Qubit.Tensor3) (i : Fin 2) =>\n  x ⬝ᵥ Arxiv220103724Preparation3Qubit.onBit ((l : Fin 3 → Fin 3) 2) (Arxiv220103724Preparation3Qubit.spin i) x"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.onBit",
+      "type": "Fin 3 →\n  Arxiv220103724Preparation3Qubit.Mat2 →\n    Arxiv220103724Preparation3Qubit.Tensor3 → Arxiv220103724Preparation3Qubit.Tensor3",
+      "value": "fun (i : Fin 3) (U : Arxiv220103724Preparation3Qubit.Mat2) (x : Arxiv220103724Preparation3Qubit.Tensor3)\n    (b : Arxiv220103724Preparation3Qubit.Bits) =>\n  ∑ j : Fin 2,\n    U (Arxiv220103724Preparation3Qubit.bitAt b i) j *\n      x (if i = 2 then j else b.1, if i = 1 then j else b.2.1, if i = 0 then j else b.2.2)"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.oneTest",
+      "type": "Arxiv220103724Preparation3Qubit.Line3 →\n  Arxiv220103724Preparation3Qubit.Tensor3 → Arxiv220103724Preparation3Qubit.Tensor3 → Prop",
+      "value": "fun (l : Arxiv220103724Preparation3Qubit.Line3) (x y : Arxiv220103724Preparation3Qubit.Tensor3) =>\n  Arxiv220103724Preparation3Qubit.radius l x = Arxiv220103724Preparation3Qubit.radius l y ∧\n    (Arxiv220103724Preparation3Qubit.radius l x = 1 ∨\n      Arxiv220103724Preparation3Qubit.radius l x < 1 ∧\n        ∃ (H : Arxiv220103724Preparation3Qubit.Mat4) (G : Arxiv220103724Preparation3Qubit.Mat4),\n          Arxiv220103724Preparation3Qubit.frame l x H ∧\n            Arxiv220103724Preparation3Qubit.frame l y G ∧\n              Arxiv220103724Preparation3Qubit.traceTest (Arxiv220103724Preparation3Qubit.radius l x) H G)"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.oriented",
+      "type": "Arxiv220103724Preparation3Qubit.Mat4 → Prop",
+      "value": "fun (H : Arxiv220103724Preparation3Qubit.Mat4) => Matrix.transpose H * H = 1 ∧ Matrix.det H = 1"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.passes",
+      "type": "Arxiv220103724Preparation3Qubit.Branches →\n  Arxiv220103724Preparation3Qubit.Tensor3 → Arxiv220103724Preparation3Qubit.Tensor3 → ℝ → Prop",
+      "value": "fun (B : Arxiv220103724Preparation3Qubit.Branches) (x y : Arxiv220103724Preparation3Qubit.Tensor3) (t : ℝ) =>\n  ∃ branch ∈ B,\n    ∀ a ∈ branch,\n      have z := Polynomial.eval t (Arxiv220103724Preparation3Qubit.specializeAt x y a.1);\n      if a.2 = true then z < 0 else z ≤ 0"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.phaseCoord",
+      "type": "Arxiv220103724Preparation3Qubit.Tensor3 → ℝ → ℝ → ℝ → ℂ",
+      "value": "fun (x : Arxiv220103724Preparation3Qubit.Tensor3) (s₂ s₁ s₀ : ℝ) =>\n  ∑ b : Arxiv220103724Preparation3Qubit.Bits,\n    ↑(x b) * (-Complex.I * ↑s₂) ^ ↑b.1 * (-Complex.I * ↑s₁) ^ ↑b.2.1 * (-Complex.I * ↑s₀) ^ ↑b.2.2",
+      "value_typed": "fun (x : Arxiv220103724Preparation3Qubit.Tensor3) (s₂ s₁ s₀ : ℝ) =>\n  ∑ b : Arxiv220103724Preparation3Qubit.Bits,\n    (↑(x b) : ℂ) * (-Complex.I * (↑s₂ : ℂ)) ^ (↑b.1 : ℕ) * (-Complex.I * (↑s₁ : ℂ)) ^ (↑b.2.1 : ℕ) *\n      (-Complex.I * (↑s₀ : ℂ)) ^ (↑b.2.2 : ℕ)"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.phaseProduct",
+      "type": "Arxiv220103724Preparation3Qubit.Tensor3 → ℂ",
+      "value": "fun (x : Arxiv220103724Preparation3Qubit.Tensor3) =>\n  Arxiv220103724Preparation3Qubit.phaseCoord x 1 1 1 * Arxiv220103724Preparation3Qubit.phaseCoord x 1 (-1) (-1) *\n      Arxiv220103724Preparation3Qubit.phaseCoord x (-1) 1 (-1) *\n    Arxiv220103724Preparation3Qubit.phaseCoord x (-1) (-1) 1"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.radius",
+      "type": "Arxiv220103724Preparation3Qubit.Line3 → Arxiv220103724Preparation3Qubit.Tensor3 → ℝ",
+      "value": "fun (l : Arxiv220103724Preparation3Qubit.Line3) (x : Arxiv220103724Preparation3Qubit.Tensor3) =>\n  √(1 - 4 * ((Arxiv220103724Preparation3Qubit.slices l x).transpose * Arxiv220103724Preparation3Qubit.slices l x).det)"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.rot",
+      "type": "ℝ → Arxiv220103724Preparation3Qubit.Mat2",
+      "value": "fun (t : ℝ) => !![Real.cos t, -Real.sin t; Real.sin t, Real.cos t]"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.ryConverts",
+      "type": "List Arxiv220103724Preparation3Qubit.Edge3 →\n  Arxiv220103724Preparation3Qubit.Tensor3 → Arxiv220103724Preparation3Qubit.Tensor3 → Prop",
+      "value": "fun (w : List Arxiv220103724Preparation3Qubit.Edge3) (x y : Arxiv220103724Preparation3Qubit.Tensor3) =>\n  List.foldr\n    (fun (e : Arxiv220103724Preparation3Qubit.Edge3) (next : Arxiv220103724Preparation3Qubit.Tensor3 → Prop)\n        (z : Arxiv220103724Preparation3Qubit.Tensor3) =>\n      ∃ (t : Fin 3 → ℝ), next (Arxiv220103724Preparation3Qubit.cz e (Arxiv220103724Preparation3Qubit.layer t z)))\n    (fun (z : Arxiv220103724Preparation3Qubit.Tensor3) =>\n      ∃ (t : Fin 3 → ℝ), Arxiv220103724Preparation3Qubit.layer t z = y)\n    w x"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℝ"
+          ],
+          "name": "Arxiv220103724Preparation3Qubit.sampleX.eq_1",
+          "statement": "∀ (b : Arxiv220103724Preparation3Qubit.Bits), Arxiv220103724Preparation3Qubit.sampleX b = (1 + 4 * (↑(↑b.1 : ℕ) : ℝ) + 2 * (↑(↑b.2.1 : ℕ) : ℝ) + (↑(↑b.2.2 : ℕ) : ℝ)) / √204"
+        }
+      ],
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.sampleX",
+      "type": "Arxiv220103724Preparation3Qubit.Tensor3",
+      "value": "fun (b : Arxiv220103724Preparation3Qubit.Bits) => (1 + 4 * ↑↑b.1 + 2 * ↑↑b.2.1 + ↑↑b.2.2) / √204",
+      "value_typed": "fun (b : Arxiv220103724Preparation3Qubit.Bits) =>\n  (1 + 4 * (↑(↑b.1 : ℕ) : ℝ) + 2 * (↑(↑b.2.1 : ℕ) : ℝ) + (↑(↑b.2.2 : ℕ) : ℝ)) / √204"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.sampleY",
+      "type": "Arxiv220103724Preparation3Qubit.Tensor3",
+      "value": "Arxiv220103724Preparation3Qubit.cz 2 (Arxiv220103724Preparation3Qubit.cz 0 Arxiv220103724Preparation3Qubit.sampleX)"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.samples",
+      "type": "Arxiv220103724Preparation3Qubit.Branches →\n  Arxiv220103724Preparation3Qubit.Tensor3 → Arxiv220103724Preparation3Qubit.Tensor3 → Finset ℝ → Prop",
+      "value": "fun (B : Arxiv220103724Preparation3Qubit.Branches) (x y : Arxiv220103724Preparation3Qubit.Tensor3) (S : Finset ℝ) =>\n  ∀ (t : ℝ),\n    ∃ s ∈ S,\n      ∀ branch ∈ B,\n        ∀ a ∈ branch,\n          ∀ (r : ℝ),\n            Arxiv220103724Preparation3Qubit.specializeAt x y a.1 ≠ 0 →\n              Polynomial.eval r (Arxiv220103724Preparation3Qubit.specializeAt x y a.1) = 0 →\n                (t < r ↔ s < r) ∧ (r < t ↔ r < s)"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.separation",
+      "type": "Arxiv220103724Preparation3Qubit.Tensor3 → Arxiv220103724Preparation3Qubit.Tensor3 → ℝ",
+      "value": "fun (x y : Arxiv220103724Preparation3Qubit.Tensor3) => √(∑ b : Arxiv220103724Preparation3Qubit.Bits, (x b - y b) ^ 2)"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.slices",
+      "type": "Arxiv220103724Preparation3Qubit.Line3 → Arxiv220103724Preparation3Qubit.Tensor3 → Matrix (Fin 2 × Fin 2) (Fin 2) ℝ",
+      "value": "fun (l : Arxiv220103724Preparation3Qubit.Line3) (x : Arxiv220103724Preparation3Qubit.Tensor3) =>\n  Matrix.of fun (bc : Fin 2 × Fin 2) (a : Fin 2) =>\n    have b := ![bc.2, bc.1, a] ∘ ⇑(Equiv.symm l);\n    x (b 2, b 1, b 0)",
+      "value_typed": "fun (l : Arxiv220103724Preparation3Qubit.Line3) (x : Arxiv220103724Preparation3Qubit.Tensor3) =>\n  (Matrix.of : (Fin 2 × Fin 2 → Fin 2 → ℝ) → Matrix (Fin 2 × Fin 2) (Fin 2) ℝ) fun (bc : Fin 2 × Fin 2) (a : Fin 2) =>\n    have b := ![bc.2, bc.1, a] ∘ (⇑(Equiv.symm l) : Fin 3 → Fin 3);\n    x (b 2, b 1, b 0)"
+    },
+    {
+      "equations": [
+        {
+          "name": "Arxiv220103724Preparation3Qubit.specializeAt.eq_1",
+          "statement": "∀ (x y : Arxiv220103724Preparation3Qubit.Tensor3) (p : Arxiv220103724Preparation3Qubit.TestPoly), Arxiv220103724Preparation3Qubit.specializeAt x y p = MvPolynomial.eval₂ (Polynomial.C.comp (algebraMap ℚ ℝ)) (fun (o : Option (Bool × Arxiv220103724Preparation3Qubit.Bits)) => o.elim Polynomial.X fun (k : Bool × Arxiv220103724Preparation3Qubit.Bits) => (Polynomial.C : ℝ → Polynomial ℝ) (if k.1 = true then y k.2 else x k.2)) p"
+        }
+      ],
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.specializeAt",
+      "type": "Arxiv220103724Preparation3Qubit.Tensor3 →\n  Arxiv220103724Preparation3Qubit.Tensor3 → Arxiv220103724Preparation3Qubit.TestPoly → Polynomial ℝ",
+      "value": "fun (x y : Arxiv220103724Preparation3Qubit.Tensor3) (p : Arxiv220103724Preparation3Qubit.TestPoly) =>\n  MvPolynomial.eval₂ (Polynomial.C.comp (algebraMap ℚ ℝ))\n    (fun (o : Option (Bool × Arxiv220103724Preparation3Qubit.Bits)) =>\n      o.elim Polynomial.X fun (k : Bool × Arxiv220103724Preparation3Qubit.Bits) =>\n        Polynomial.C (if k.1 = true then y k.2 else x k.2))\n    p",
+      "value_typed": "fun (x y : Arxiv220103724Preparation3Qubit.Tensor3) (p : Arxiv220103724Preparation3Qubit.TestPoly) =>\n  MvPolynomial.eval₂ (Polynomial.C.comp (algebraMap ℚ ℝ))\n    (fun (o : Option (Bool × Arxiv220103724Preparation3Qubit.Bits)) =>\n      o.elim Polynomial.X fun (k : Bool × Arxiv220103724Preparation3Qubit.Bits) =>\n        (Polynomial.C : ℝ → Polynomial ℝ) (if k.1 = true then y k.2 else x k.2))\n    p"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.spectralLimit",
+      "type": "Arxiv220103724Preparation3Qubit.Line3 → Arxiv220103724Preparation3Qubit.Tensor3 → ℝ",
+      "value": "fun (l : Arxiv220103724Preparation3Qubit.Line3) (x : Arxiv220103724Preparation3Qubit.Tensor3) =>\n  have L := Arxiv220103724Preparation3Qubit.spectralMatrix l x;\n  (L 0 0 + L 1 1 + √((L 0 0 - L 1 1) ^ 2 + 4 * L 0 1 ^ 2)) / 2"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.spectralMatrix",
+      "type": "Arxiv220103724Preparation3Qubit.Line3 → Arxiv220103724Preparation3Qubit.Tensor3 → Arxiv220103724Preparation3Qubit.Mat2",
+      "value": "fun (l : Arxiv220103724Preparation3Qubit.Line3) (x : Arxiv220103724Preparation3Qubit.Tensor3) =>\n  Matrix.vecMulVec (Arxiv220103724Preparation3Qubit.marginal l x) (Arxiv220103724Preparation3Qubit.marginal l x) +\n    Matrix.transpose Arxiv220103724Preparation3Qubit.J * Arxiv220103724Preparation3Qubit.joint l x *\n        Matrix.transpose (Arxiv220103724Preparation3Qubit.joint l x) *\n      Arxiv220103724Preparation3Qubit.J"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.spin",
+      "type": "Fin 2 → Arxiv220103724Preparation3Qubit.Mat2",
+      "value": "fun (i : Fin 2) => if i = 0 then !![1, 0; 0, -1] else !![0, 1; 1, 0]"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.traceTest",
+      "type": "ℝ → Arxiv220103724Preparation3Qubit.Mat4 → Arxiv220103724Preparation3Qubit.Mat4 → Prop",
+      "value": "fun (r : ℝ) (H G : Arxiv220103724Preparation3Qubit.Mat4) =>\n  ∃ (u : ℝ) (v : ℝ), (r = 0 ∨ u = 0) ∧ Arxiv220103724Preparation3Qubit.traces H G u v = (0, 0)"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.traces",
+      "type": "Arxiv220103724Preparation3Qubit.Mat4 → Arxiv220103724Preparation3Qubit.Mat4 → ℝ → ℝ → ℝ × ℝ",
+      "value": "fun (H G : Arxiv220103724Preparation3Qubit.Mat4) (u v : ℝ) =>\n  have O := Arxiv220103724Preparation3Qubit.transfer H G u v;\n  have P := Matrix.kroneckerMap (fun (x1 x2 : ℝ) => x1 * x2) Arxiv220103724Preparation3Qubit.J 1;\n  have Q := Matrix.kroneckerMap (fun (x1 x2 : ℝ) => x1 * x2) 1 Arxiv220103724Preparation3Qubit.J;\n  ((Q.transpose * O * P * Matrix.transpose O).trace, (P.transpose * O * Q * Matrix.transpose O).trace)"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.transfer",
+      "type": "Arxiv220103724Preparation3Qubit.Mat4 →\n  Arxiv220103724Preparation3Qubit.Mat4 → ℝ → ℝ → Arxiv220103724Preparation3Qubit.Mat4",
+      "value": "fun (H G : Arxiv220103724Preparation3Qubit.Mat4) (u v : ℝ) =>\n  (G *\n      Matrix.of fun (i j : Fin 2 × Fin 2) =>\n        if i.1 = j.1 then\n          if i.1 = 0 then Arxiv220103724Preparation3Qubit.rot u i.2 j.2\n          else (Arxiv220103724Preparation3Qubit.rot v * Arxiv220103724Preparation3Qubit.spin 0) i.2 j.2\n        else 0) *\n    Matrix.transpose H",
+      "value_typed": "fun (H G : Arxiv220103724Preparation3Qubit.Mat4) (u v : ℝ) =>\n  (G *\n      (Matrix.of : (Fin 2 × Fin 2 → Fin 2 × Fin 2 → ℝ) → Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℝ)\n        fun (i j : Fin 2 × Fin 2) =>\n        if i.1 = j.1 then\n          if i.1 = 0 then Arxiv220103724Preparation3Qubit.rot u i.2 j.2\n          else (Arxiv220103724Preparation3Qubit.rot v * Arxiv220103724Preparation3Qubit.spin 0) i.2 j.2\n        else 0) *\n    Matrix.transpose H"
+    },
+    {
+      "equations": [
+        {
+          "name": "Arxiv220103724Preparation3Qubit.wStateReal.eq_1",
+          "statement": "∀ (b : Arxiv220103724Preparation3Qubit.Bits), Arxiv220103724Preparation3Qubit.wStateReal b = if b = (0, 0, 1) ∨ b = (0, 1, 0) ∨ b = (1, 0, 0) then 1 / √3 else 0"
+        }
+      ],
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.wStateReal",
+      "type": "Arxiv220103724Preparation3Qubit.Tensor3",
+      "value": "fun (b : Arxiv220103724Preparation3Qubit.Bits) => if b = (0, 0, 1) ∨ b = (0, 1, 0) ∨ b = (1, 0, 0) then 1 / √3 else 0"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.yy",
+      "type": "Arxiv220103724Preparation3Qubit.Edge3 → Arxiv220103724Preparation3Qubit.Tensor3 → ℝ",
+      "value": "fun (e : Arxiv220103724Preparation3Qubit.Edge3) (x : Arxiv220103724Preparation3Qubit.Tensor3) =>\n  -(x ⬝ᵥ\n      Arxiv220103724Preparation3Qubit.onBit (e + 1) Arxiv220103724Preparation3Qubit.J\n        (Arxiv220103724Preparation3Qubit.onBit (e + 2) Arxiv220103724Preparation3Qubit.J x))"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv220103724Preparation3Qubit.zeroTest",
+      "type": "Arxiv220103724Preparation3Qubit.Tensor3 → Arxiv220103724Preparation3Qubit.Tensor3 → Prop",
+      "value": "fun (x y : Arxiv220103724Preparation3Qubit.Tensor3) =>\n  (∀ (e : Arxiv220103724Preparation3Qubit.Edge3),\n      Arxiv220103724Preparation3Qubit.yy e x = Arxiv220103724Preparation3Qubit.yy e y) ∧\n    Arxiv220103724Preparation3Qubit.phaseProduct x = Arxiv220103724Preparation3Qubit.phaseProduct y"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "Arxiv220103724Preparation3Qubit.distance_three_region",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv220103724Preparation3Qubit.frame",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv220103724Preparation3Qubit.frame",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Arxiv220103724Preparation3Qubit.preparation_words",
+      "details": [
+        "Set.ncard"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Arxiv220103724Preparation3Qubit.radius",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Arxiv220103724Preparation3Qubit.sampleX",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv220103724Preparation3Qubit.sampleX",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Arxiv220103724Preparation3Qubit.separation",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Arxiv220103724Preparation3Qubit.spectralLimit",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv220103724Preparation3Qubit.spectralLimit",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Arxiv220103724Preparation3Qubit.wStateReal",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv220103724Preparation3Qubit.wStateReal",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "Arxiv220103724Preparation3Qubit.affine_traces",
+      "statement": "∀ (H G : Arxiv220103724Preparation3Qubit.Mat4), Arxiv220103724Preparation3Qubit.oriented H → Arxiv220103724Preparation3Qubit.oriented G → ∃ (a : ℝ) (b : ℝ) (c : ℝ) (d : ℝ) (e : ℝ) (f : ℝ), ∀ (u v : ℝ), Arxiv220103724Preparation3Qubit.traces H G u v = (a + b * Real.cos (v + u) + c * Real.sin (v + u), d + e * Real.cos (v - u) + f * Real.sin (v - u))",
+      "statement_sha256": "3989b87b1c793c054d76fd58c83767d80019ad8f9f0aa88b18f79e17e19b40eb"
+    },
+    {
+      "name": "Arxiv220103724Preparation3Qubit.distance_three_region",
+      "statement": "∑ b : Arxiv220103724Preparation3Qubit.Bits, Arxiv220103724Preparation3Qubit.ket000Real b ^ 2 = 1 ∧ ∑ b : Arxiv220103724Preparation3Qubit.Bits, Arxiv220103724Preparation3Qubit.wStateReal b ^ 2 = 1 ∧ ∀ (x y : Arxiv220103724Preparation3Qubit.RealUnit3), Arxiv220103724Preparation3Qubit.separation (↑x) Arxiv220103724Preparation3Qubit.ket000Real + Arxiv220103724Preparation3Qubit.separation (↑y) Arxiv220103724Preparation3Qubit.wStateReal < 1 / 3 → Arxiv220103724Preparation3Qubit.costIs (↑x) (↑y) 3",
+      "statement_sha256": "9c1e983f154528efe78eb98696613a164650c879466c01242a89461128a8cdf0",
+      "statement_typed": "∑ b : Arxiv220103724Preparation3Qubit.Bits, Arxiv220103724Preparation3Qubit.ket000Real b ^ 2 = 1 ∧ ∑ b : Arxiv220103724Preparation3Qubit.Bits, Arxiv220103724Preparation3Qubit.wStateReal b ^ 2 = 1 ∧ ∀ (x y : Arxiv220103724Preparation3Qubit.RealUnit3), Arxiv220103724Preparation3Qubit.separation (↑x : Arxiv220103724Preparation3Qubit.Tensor3) Arxiv220103724Preparation3Qubit.ket000Real + Arxiv220103724Preparation3Qubit.separation (↑y : Arxiv220103724Preparation3Qubit.Tensor3) Arxiv220103724Preparation3Qubit.wStateReal < 1 / 3 → Arxiv220103724Preparation3Qubit.costIs (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3) 3"
+    },
+    {
+      "name": "Arxiv220103724Preparation3Qubit.distance_two_region",
+      "statement": "∑ b : Arxiv220103724Preparation3Qubit.Bits, Arxiv220103724Preparation3Qubit.sampleX b ^ 2 = 1 ∧ ∑ b : Arxiv220103724Preparation3Qubit.Bits, Arxiv220103724Preparation3Qubit.sampleY b ^ 2 = 1 ∧ ∃ (ε : ℝ), 0 < ε ∧ ∀ (x y : Arxiv220103724Preparation3Qubit.RealUnit3), Arxiv220103724Preparation3Qubit.separation (↑x) Arxiv220103724Preparation3Qubit.sampleX + Arxiv220103724Preparation3Qubit.separation (↑y) Arxiv220103724Preparation3Qubit.sampleY < ε → Arxiv220103724Preparation3Qubit.costIs (↑x) (↑y) 2",
+      "statement_sha256": "1b9144485889bd88407c34a861c33e9bf7c22cfd945d4edd2c328caf85d5644f",
+      "statement_typed": "∑ b : Arxiv220103724Preparation3Qubit.Bits, Arxiv220103724Preparation3Qubit.sampleX b ^ 2 = 1 ∧ ∑ b : Arxiv220103724Preparation3Qubit.Bits, Arxiv220103724Preparation3Qubit.sampleY b ^ 2 = 1 ∧ ∃ (ε : ℝ), 0 < ε ∧ ∀ (x y : Arxiv220103724Preparation3Qubit.RealUnit3), Arxiv220103724Preparation3Qubit.separation (↑x : Arxiv220103724Preparation3Qubit.Tensor3) Arxiv220103724Preparation3Qubit.sampleX + Arxiv220103724Preparation3Qubit.separation (↑y : Arxiv220103724Preparation3Qubit.Tensor3) Arxiv220103724Preparation3Qubit.sampleY < ε → Arxiv220103724Preparation3Qubit.costIs (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3) 2"
+    },
+    {
+      "name": "Arxiv220103724Preparation3Qubit.finite_root_test",
+      "statement": "∀ (B : Arxiv220103724Preparation3Qubit.Branches) (x y : Arxiv220103724Preparation3Qubit.RealUnit3), (∀ (b : Arxiv220103724Preparation3Qubit.Bits), IsAlgebraic ℚ (↑x b)) → (∀ (b : Arxiv220103724Preparation3Qubit.Bits), IsAlgebraic ℚ (↑y b)) → (∀ branch ∈ B, ∀ a ∈ branch, ∀ (n : ℕ), IsAlgebraic ℚ ((Arxiv220103724Preparation3Qubit.specializeAt (↑x) (↑y) a.1).coeff n)) ∧ (∃ (S : Finset ℝ), Arxiv220103724Preparation3Qubit.samples B (↑x) (↑y) S ∧ ∀ s ∈ S, IsAlgebraic ℚ s) ∧ ∀ (S : Finset ℝ), Arxiv220103724Preparation3Qubit.samples B (↑x) (↑y) S → ((∃ (t : ℝ), Arxiv220103724Preparation3Qubit.passes B (↑x) (↑y) t) ↔ ∃ t ∈ S, Arxiv220103724Preparation3Qubit.passes B (↑x) (↑y) t)",
+      "statement_sha256": "5e7649c876e3852d73e612769c86f7b5c21025d606376a37a0a795d9f4004685",
+      "statement_typed": "∀ (B : Arxiv220103724Preparation3Qubit.Branches) (x y : Arxiv220103724Preparation3Qubit.RealUnit3), (∀ (b : Arxiv220103724Preparation3Qubit.Bits), IsAlgebraic ℚ ((↑x : Arxiv220103724Preparation3Qubit.Tensor3) b)) → (∀ (b : Arxiv220103724Preparation3Qubit.Bits), IsAlgebraic ℚ ((↑y : Arxiv220103724Preparation3Qubit.Tensor3) b)) → (∀ branch ∈ B, ∀ a ∈ branch, ∀ (n : ℕ), IsAlgebraic ℚ (((Arxiv220103724Preparation3Qubit.specializeAt (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3) a.1).coeff : ℕ → ℝ) n)) ∧ (∃ (S : Finset ℝ), Arxiv220103724Preparation3Qubit.samples B (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3) S ∧ ∀ s ∈ S, IsAlgebraic ℚ s) ∧ ∀ (S : Finset ℝ), Arxiv220103724Preparation3Qubit.samples B (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3) S → ((∃ (t : ℝ), Arxiv220103724Preparation3Qubit.passes B (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3) t) ↔ ∃ t ∈ S, Arxiv220103724Preparation3Qubit.passes B (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3) t)"
+    },
+    {
+      "name": "Arxiv220103724Preparation3Qubit.first_success",
+      "statement": "∀ (x y : Arxiv220103724Preparation3Qubit.RealUnit3) (n : ℕ), Arxiv220103724Preparation3Qubit.costIs (↑x) (↑y) n ↔ n ≤ 3 ∧ (n = 3 ∨ Arxiv220103724Preparation3Qubit.accepts (↑x) (↑y) n) ∧ ∀ k < n, ¬Arxiv220103724Preparation3Qubit.accepts (↑x) (↑y) k",
+      "statement_sha256": "2091da29c9394caa45dbeb0cb39b041b77b439087b9a08195a959c020696d4df",
+      "statement_typed": "∀ (x y : Arxiv220103724Preparation3Qubit.RealUnit3) (n : ℕ), Arxiv220103724Preparation3Qubit.costIs (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3) n ↔ n ≤ 3 ∧ (n = 3 ∨ Arxiv220103724Preparation3Qubit.accepts (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3) n) ∧ ∀ k < n, ¬Arxiv220103724Preparation3Qubit.accepts (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3) k"
+    },
+    {
+      "name": "Arxiv220103724Preparation3Qubit.one_criterion",
+      "statement": "∀ (l : Arxiv220103724Preparation3Qubit.Line3) (x y : Arxiv220103724Preparation3Qubit.RealUnit3), (Arxiv220103724Preparation3Qubit.ryConverts [l 2] ↑x ↑y ↔ Arxiv220103724Preparation3Qubit.oneTest l ↑x ↑y) ∧ (Arxiv220103724Preparation3Qubit.radius l ↑x = Arxiv220103724Preparation3Qubit.radius l ↑y → Arxiv220103724Preparation3Qubit.radius l ↑x < 1 → (∃ (H : Arxiv220103724Preparation3Qubit.Mat4) (G : Arxiv220103724Preparation3Qubit.Mat4), Arxiv220103724Preparation3Qubit.frame l (↑x) H ∧ Arxiv220103724Preparation3Qubit.frame l (↑y) G) ∧ ∀ (H G : Arxiv220103724Preparation3Qubit.Mat4), Arxiv220103724Preparation3Qubit.frame l (↑x) H → Arxiv220103724Preparation3Qubit.frame l (↑y) G → (Arxiv220103724Preparation3Qubit.ryConverts [l 2] ↑x ↑y ↔ Arxiv220103724Preparation3Qubit.traceTest (Arxiv220103724Preparation3Qubit.radius l ↑x) H G))",
+      "statement_sha256": "484631b4b01747e90d2853517808314c3856a79a008883f6277d6cb5574c562d",
+      "statement_typed": "∀ (l : Arxiv220103724Preparation3Qubit.Line3) (x y : Arxiv220103724Preparation3Qubit.RealUnit3), (Arxiv220103724Preparation3Qubit.ryConverts [(l : Fin 3 → Fin 3) 2] (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3) ↔ Arxiv220103724Preparation3Qubit.oneTest l (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3)) ∧ (Arxiv220103724Preparation3Qubit.radius l (↑x : Arxiv220103724Preparation3Qubit.Tensor3) = Arxiv220103724Preparation3Qubit.radius l (↑y : Arxiv220103724Preparation3Qubit.Tensor3) → Arxiv220103724Preparation3Qubit.radius l (↑x : Arxiv220103724Preparation3Qubit.Tensor3) < 1 → (∃ (H : Arxiv220103724Preparation3Qubit.Mat4) (G : Arxiv220103724Preparation3Qubit.Mat4), Arxiv220103724Preparation3Qubit.frame l (↑x : Arxiv220103724Preparation3Qubit.Tensor3) H ∧ Arxiv220103724Preparation3Qubit.frame l (↑y : Arxiv220103724Preparation3Qubit.Tensor3) G) ∧ ∀ (H G : Arxiv220103724Preparation3Qubit.Mat4), Arxiv220103724Preparation3Qubit.frame l (↑x : Arxiv220103724Preparation3Qubit.Tensor3) H → Arxiv220103724Preparation3Qubit.frame l (↑y : Arxiv220103724Preparation3Qubit.Tensor3) G → (Arxiv220103724Preparation3Qubit.ryConverts [(l : Fin 3 → Fin 3) 2] (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3) ↔ Arxiv220103724Preparation3Qubit.traceTest (Arxiv220103724Preparation3Qubit.radius l (↑x : Arxiv220103724Preparation3Qubit.Tensor3)) H G))"
+    },
+    {
+      "name": "Arxiv220103724Preparation3Qubit.ordered_conversion",
+      "statement": "∀ (l : Arxiv220103724Preparation3Qubit.Line3) (x y : Arxiv220103724Preparation3Qubit.RealUnit3), (Arxiv220103724Preparation3Qubit.radius l ↑y ≤ Arxiv220103724Preparation3Qubit.radius l ↑x → Arxiv220103724Preparation3Qubit.ryConverts [l 0, l 2, l 2] ↑x ↑y) ∧ (Arxiv220103724Preparation3Qubit.radius l ↑x ≤ Arxiv220103724Preparation3Qubit.radius l ↑y → Arxiv220103724Preparation3Qubit.ryConverts [l 2, l 2, l 0] ↑x ↑y) ∧ (Arxiv220103724Preparation3Qubit.radius l ↑x = Arxiv220103724Preparation3Qubit.radius l ↑y → Arxiv220103724Preparation3Qubit.ryConverts [l 2, l 2] ↑x ↑y)",
+      "statement_sha256": "f4eabbdad96fa3d16ac0d4fd8e1d378a88a9112a25e856299e4afc5cd05cbc40",
+      "statement_typed": "∀ (l : Arxiv220103724Preparation3Qubit.Line3) (x y : Arxiv220103724Preparation3Qubit.RealUnit3), (Arxiv220103724Preparation3Qubit.radius l (↑y : Arxiv220103724Preparation3Qubit.Tensor3) ≤ Arxiv220103724Preparation3Qubit.radius l (↑x : Arxiv220103724Preparation3Qubit.Tensor3) → Arxiv220103724Preparation3Qubit.ryConverts [(l : Fin 3 → Fin 3) 0, (l : Fin 3 → Fin 3) 2, (l : Fin 3 → Fin 3) 2] (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3)) ∧ (Arxiv220103724Preparation3Qubit.radius l (↑x : Arxiv220103724Preparation3Qubit.Tensor3) ≤ Arxiv220103724Preparation3Qubit.radius l (↑y : Arxiv220103724Preparation3Qubit.Tensor3) → Arxiv220103724Preparation3Qubit.ryConverts [(l : Fin 3 → Fin 3) 2, (l : Fin 3 → Fin 3) 2, (l : Fin 3 → Fin 3) 0] (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3)) ∧ (Arxiv220103724Preparation3Qubit.radius l (↑x : Arxiv220103724Preparation3Qubit.Tensor3) = Arxiv220103724Preparation3Qubit.radius l (↑y : Arxiv220103724Preparation3Qubit.Tensor3) → Arxiv220103724Preparation3Qubit.ryConverts [(l : Fin 3 → Fin 3) 2, (l : Fin 3 → Fin 3) 2] (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3))"
+    },
+    {
+      "name": "Arxiv220103724Preparation3Qubit.preparation_words",
+      "statement": "have U := {p : Arxiv220103724Preparation3Qubit.Triple | ∀ (y : Arxiv220103724Preparation3Qubit.RealUnit3), Arxiv220103724Preparation3Qubit.ryConverts [p.1, p.2.1, p.2.2] Arxiv220103724Preparation3Qubit.ket000Real ↑y};\nhave triangles := {p : Arxiv220103724Preparation3Qubit.Triple | p.1 ≠ p.2.1 ∧ p.1 ≠ p.2.2 ∧ p.2.1 ≠ p.2.2};\n(∀ (p : Arxiv220103724Preparation3Qubit.Triple), p ∈ U ↔ p.1 ≠ p.2.1) ∧ Fintype.card Arxiv220103724Preparation3Qubit.Triple = 27 ∧ U.ncard = 18 ∧ triangles ⊆ U ∧ triangles.ncard = 6",
+      "statement_sha256": "4d691af70ad8fa7c9523b55154f443f637dce0be4f6304106056b24a0368bc93",
+      "statement_typed": "have U := {p : Arxiv220103724Preparation3Qubit.Triple | ∀ (y : Arxiv220103724Preparation3Qubit.RealUnit3), Arxiv220103724Preparation3Qubit.ryConverts [p.1, p.2.1, p.2.2] Arxiv220103724Preparation3Qubit.ket000Real (↑y : Arxiv220103724Preparation3Qubit.Tensor3)};\nhave triangles := {p : Arxiv220103724Preparation3Qubit.Triple | p.1 ≠ p.2.1 ∧ p.1 ≠ p.2.2 ∧ p.2.1 ≠ p.2.2};\n(∀ (p : Arxiv220103724Preparation3Qubit.Triple), p ∈ U ↔ p.1 ≠ p.2.1) ∧ Fintype.card Arxiv220103724Preparation3Qubit.Triple = 27 ∧ U.ncard = 18 ∧ triangles ⊆ U ∧ triangles.ncard = 6"
+    },
+    {
+      "name": "Arxiv220103724Preparation3Qubit.real_line_conversion",
+      "statement": "(∀ (l : Arxiv220103724Preparation3Qubit.Line3) (x y : Arxiv220103724Preparation3Qubit.RealUnit3), ∃ (w : List Arxiv220103724Preparation3Qubit.Edge3), w.length ≤ 3 ∧ (∀ e ∈ w, e ∈ l.edges) ∧ Arxiv220103724Preparation3Qubit.ryConverts w ↑x ↑y) ∧ ∀ (w : List Arxiv220103724Preparation3Qubit.Edge3), w.length ≤ 2 → ¬Arxiv220103724Preparation3Qubit.ryConverts w Arxiv220103724Preparation3Qubit.ket000Real Arxiv220103724Preparation3Qubit.wStateReal",
+      "statement_sha256": "5dfc96221c380c9257c12cd71761c95744edbeeabab58e3448159191ced1356f",
+      "statement_typed": "(∀ (l : Arxiv220103724Preparation3Qubit.Line3) (x y : Arxiv220103724Preparation3Qubit.RealUnit3), ∃ (w : List Arxiv220103724Preparation3Qubit.Edge3), w.length ≤ 3 ∧ (∀ e ∈ w, e ∈ l.edges) ∧ Arxiv220103724Preparation3Qubit.ryConverts w (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3)) ∧ ∀ (w : List Arxiv220103724Preparation3Qubit.Edge3), w.length ≤ 2 → ¬Arxiv220103724Preparation3Qubit.ryConverts w Arxiv220103724Preparation3Qubit.ket000Real Arxiv220103724Preparation3Qubit.wStateReal"
+    },
+    {
+      "name": "Arxiv220103724Preparation3Qubit.scalar_reduction",
+      "statement": "∀ (l : Arxiv220103724Preparation3Qubit.Line3), ∃ (B₀ : Arxiv220103724Preparation3Qubit.Branches) (B₁ : Arxiv220103724Preparation3Qubit.Branches) (B₂ : Arxiv220103724Preparation3Qubit.Branches) (B₃ : Arxiv220103724Preparation3Qubit.Branches), ∀ (x y : Arxiv220103724Preparation3Qubit.RealUnit3), (Arxiv220103724Preparation3Qubit.zeroTest ↑x ↑y ↔ Arxiv220103724Preparation3Qubit.passes B₀ (↑x) (↑y) 0) ∧ (Arxiv220103724Preparation3Qubit.oneTest l ↑x ↑y ↔ Arxiv220103724Preparation3Qubit.passes B₁ (↑x) (↑y) 0) ∧ (Arxiv220103724Preparation3Qubit.radius l ↑x = Arxiv220103724Preparation3Qubit.radius l ↑y ↔ Arxiv220103724Preparation3Qubit.passes B₂ (↑x) (↑y) 0) ∧ ((∀ (k : Arxiv220103724Preparation3Qubit.Line3), Arxiv220103724Preparation3Qubit.radius k ↑x ≠ Arxiv220103724Preparation3Qubit.radius k ↑y) → (Arxiv220103724Preparation3Qubit.distinctTest l ↑x ↑y ↔ ∃ (t : ℝ), Arxiv220103724Preparation3Qubit.passes B₃ (↑x) (↑y) t))",
+      "statement_sha256": "7c42eb35f116a64a69bddb7a8347d9ef3e7e0cc55cca3ff3281d91e80dddef30",
+      "statement_typed": "∀ (l : Arxiv220103724Preparation3Qubit.Line3), ∃ (B₀ : Arxiv220103724Preparation3Qubit.Branches) (B₁ : Arxiv220103724Preparation3Qubit.Branches) (B₂ : Arxiv220103724Preparation3Qubit.Branches) (B₃ : Arxiv220103724Preparation3Qubit.Branches), ∀ (x y : Arxiv220103724Preparation3Qubit.RealUnit3), (Arxiv220103724Preparation3Qubit.zeroTest (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3) ↔ Arxiv220103724Preparation3Qubit.passes B₀ (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3) 0) ∧ (Arxiv220103724Preparation3Qubit.oneTest l (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3) ↔ Arxiv220103724Preparation3Qubit.passes B₁ (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3) 0) ∧ (Arxiv220103724Preparation3Qubit.radius l (↑x : Arxiv220103724Preparation3Qubit.Tensor3) = Arxiv220103724Preparation3Qubit.radius l (↑y : Arxiv220103724Preparation3Qubit.Tensor3) ↔ Arxiv220103724Preparation3Qubit.passes B₂ (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3) 0) ∧ ((∀ (k : Arxiv220103724Preparation3Qubit.Line3), Arxiv220103724Preparation3Qubit.radius k (↑x : Arxiv220103724Preparation3Qubit.Tensor3) ≠ Arxiv220103724Preparation3Qubit.radius k (↑y : Arxiv220103724Preparation3Qubit.Tensor3)) → (Arxiv220103724Preparation3Qubit.distinctTest l (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3) ↔ ∃ (t : ℝ), Arxiv220103724Preparation3Qubit.passes B₃ (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3) t))"
+    },
+    {
+      "name": "Arxiv220103724Preparation3Qubit.spectral_criteria",
+      "statement": "∀ (l : Arxiv220103724Preparation3Qubit.Line3) (x y : Arxiv220103724Preparation3Qubit.RealUnit3), (Arxiv220103724Preparation3Qubit.ryConverts [l 0, l 2, l 2] ↑x ↑y ↔ Arxiv220103724Preparation3Qubit.radius l ↑y ^ 2 ≤ Arxiv220103724Preparation3Qubit.spectralLimit l ↑x) ∧ (Arxiv220103724Preparation3Qubit.ryConverts [l 2, l 2, l 0] ↑x ↑y ↔ Arxiv220103724Preparation3Qubit.radius l ↑x ^ 2 ≤ Arxiv220103724Preparation3Qubit.spectralLimit l ↑y)",
+      "statement_sha256": "e965d58ef2f3ed09894cbe1ca709651044706d71e0a7c5211279be43decb6ea5",
+      "statement_typed": "∀ (l : Arxiv220103724Preparation3Qubit.Line3) (x y : Arxiv220103724Preparation3Qubit.RealUnit3), (Arxiv220103724Preparation3Qubit.ryConverts [(l : Fin 3 → Fin 3) 0, (l : Fin 3 → Fin 3) 2, (l : Fin 3 → Fin 3) 2] (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3) ↔ Arxiv220103724Preparation3Qubit.radius l (↑y : Arxiv220103724Preparation3Qubit.Tensor3) ^ 2 ≤ Arxiv220103724Preparation3Qubit.spectralLimit l (↑x : Arxiv220103724Preparation3Qubit.Tensor3)) ∧ (Arxiv220103724Preparation3Qubit.ryConverts [(l : Fin 3 → Fin 3) 2, (l : Fin 3 → Fin 3) 2, (l : Fin 3 → Fin 3) 0] (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3) ↔ Arxiv220103724Preparation3Qubit.radius l (↑x : Arxiv220103724Preparation3Qubit.Tensor3) ^ 2 ≤ Arxiv220103724Preparation3Qubit.spectralLimit l (↑y : Arxiv220103724Preparation3Qubit.Tensor3))"
+    },
+    {
+      "name": "Arxiv220103724Preparation3Qubit.two_criteria",
+      "statement": "∀ (l : Arxiv220103724Preparation3Qubit.Line3) (x y : Arxiv220103724Preparation3Qubit.RealUnit3), (Arxiv220103724Preparation3Qubit.ryConverts [l 2, l 2] ↑x ↑y ↔ Arxiv220103724Preparation3Qubit.radius l ↑x = Arxiv220103724Preparation3Qubit.radius l ↑y) ∧ (Arxiv220103724Preparation3Qubit.ryConverts [l 0, l 2] ↑x ↑y ↔ Arxiv220103724Preparation3Qubit.distinctTest l ↑x ↑y)",
+      "statement_sha256": "562e835b3fcba81e17808dd1fc792c72c7f7c66a47271e4240c2a19bf2e11d55",
+      "statement_typed": "∀ (l : Arxiv220103724Preparation3Qubit.Line3) (x y : Arxiv220103724Preparation3Qubit.RealUnit3), (Arxiv220103724Preparation3Qubit.ryConverts [(l : Fin 3 → Fin 3) 2, (l : Fin 3 → Fin 3) 2] (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3) ↔ Arxiv220103724Preparation3Qubit.radius l (↑x : Arxiv220103724Preparation3Qubit.Tensor3) = Arxiv220103724Preparation3Qubit.radius l (↑y : Arxiv220103724Preparation3Qubit.Tensor3)) ∧ (Arxiv220103724Preparation3Qubit.ryConverts [(l : Fin 3 → Fin 3) 0, (l : Fin 3 → Fin 3) 2] (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3) ↔ Arxiv220103724Preparation3Qubit.distinctTest l (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3))"
+    },
+    {
+      "name": "Arxiv220103724Preparation3Qubit.zero_criterion",
+      "statement": "∀ (x y : Arxiv220103724Preparation3Qubit.RealUnit3), Arxiv220103724Preparation3Qubit.ryConverts [] ↑x ↑y ↔ Arxiv220103724Preparation3Qubit.zeroTest ↑x ↑y",
+      "statement_sha256": "ca80d622896885e1844c92a87b54a7acd8b4fe8cb43cf762a4f9dbbfbc176673",
+      "statement_typed": "∀ (x y : Arxiv220103724Preparation3Qubit.RealUnit3), Arxiv220103724Preparation3Qubit.ryConverts [] (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3) ↔ Arxiv220103724Preparation3Qubit.zeroTest (↑x : Arxiv220103724Preparation3Qubit.Tensor3) (↑y : Arxiv220103724Preparation3Qubit.Tensor3)"
+    }
+  ]
+}

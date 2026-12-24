@@ -1,0 +1,139 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "5dabccb657c28370b96e792a3e9458538d86fe111f7e97ad0291ca83f861c1ef",
+    "lake-manifest.json": "ccbe32bd6565e60fe531d072154ba3e56bca57b52af1dde97c4ca5dcb97f202b",
+    "lakefile.toml": "93295594173ff688fcc14e5340248387f3fe0b7d5420ca50c3d5ef196e22025e",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "293bcd06372f08324373f69e4bcf42d13373d8ee5115804e337790126f0a16d7",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "Arxiv220103724Preparation3Qubit.distance_three_region",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv220103724Preparation3Qubit.frame",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv220103724Preparation3Qubit.frame",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "Arxiv220103724Preparation3Qubit.preparation_words",
+        "details": [
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "Arxiv220103724Preparation3Qubit.radius",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "Arxiv220103724Preparation3Qubit.sampleX",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv220103724Preparation3Qubit.sampleX",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "Arxiv220103724Preparation3Qubit.separation",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "Arxiv220103724Preparation3Qubit.spectralLimit",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv220103724Preparation3Qubit.spectralLimit",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "Arxiv220103724Preparation3Qubit.wStateReal",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv220103724Preparation3Qubit.wStateReal",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      }
+    ],
+    "nonvacuity": {
+      "Arxiv220103724Preparation3Qubit.affine_traces": "∃ (H : Arxiv220103724Preparation3Qubit.Mat4) (G : Arxiv220103724Preparation3Qubit.Mat4) (_ : Arxiv220103724Preparation3Qubit.oriented H) (_ : Arxiv220103724Preparation3Qubit.oriented G), True",
+      "Arxiv220103724Preparation3Qubit.distance_three_region": "True",
+      "Arxiv220103724Preparation3Qubit.distance_two_region": "True",
+      "Arxiv220103724Preparation3Qubit.finite_root_test": "∃ (B : Arxiv220103724Preparation3Qubit.Branches) (x : Arxiv220103724Preparation3Qubit.RealUnit3) (y : Arxiv220103724Preparation3Qubit.RealUnit3) (_ : ∀ (b : Arxiv220103724Preparation3Qubit.Bits), IsAlgebraic ℚ (↑x b)) (_ : ∀ (b : Arxiv220103724Preparation3Qubit.Bits), IsAlgebraic ℚ (↑y b)), True",
+      "Arxiv220103724Preparation3Qubit.first_success": "∃ (x : Arxiv220103724Preparation3Qubit.RealUnit3) (y : Arxiv220103724Preparation3Qubit.RealUnit3) (n : ℕ), True",
+      "Arxiv220103724Preparation3Qubit.one_criterion": "∃ (l : Arxiv220103724Preparation3Qubit.Line3) (x : Arxiv220103724Preparation3Qubit.RealUnit3) (y : Arxiv220103724Preparation3Qubit.RealUnit3), True",
+      "Arxiv220103724Preparation3Qubit.ordered_conversion": "∃ (l : Arxiv220103724Preparation3Qubit.Line3) (x : Arxiv220103724Preparation3Qubit.RealUnit3) (y : Arxiv220103724Preparation3Qubit.RealUnit3), True",
+      "Arxiv220103724Preparation3Qubit.preparation_words": "True",
+      "Arxiv220103724Preparation3Qubit.real_line_conversion": "True",
+      "Arxiv220103724Preparation3Qubit.scalar_reduction": "∃ (l : Arxiv220103724Preparation3Qubit.Line3), True",
+      "Arxiv220103724Preparation3Qubit.spectral_criteria": "∃ (l : Arxiv220103724Preparation3Qubit.Line3) (x : Arxiv220103724Preparation3Qubit.RealUnit3) (y : Arxiv220103724Preparation3Qubit.RealUnit3), True",
+      "Arxiv220103724Preparation3Qubit.two_criteria": "∃ (l : Arxiv220103724Preparation3Qubit.Line3) (x : Arxiv220103724Preparation3Qubit.RealUnit3) (y : Arxiv220103724Preparation3Qubit.RealUnit3), True",
+      "Arxiv220103724Preparation3Qubit.zero_criterion": "∃ (x : Arxiv220103724Preparation3Qubit.RealUnit3) (y : Arxiv220103724Preparation3Qubit.RealUnit3), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "Arxiv220103724Preparation3Qubit.affine_traces": "3989b87b1c793c054d76fd58c83767d80019ad8f9f0aa88b18f79e17e19b40eb",
+      "Arxiv220103724Preparation3Qubit.distance_three_region": "9c1e983f154528efe78eb98696613a164650c879466c01242a89461128a8cdf0",
+      "Arxiv220103724Preparation3Qubit.distance_two_region": "1b9144485889bd88407c34a861c33e9bf7c22cfd945d4edd2c328caf85d5644f",
+      "Arxiv220103724Preparation3Qubit.finite_root_test": "5e7649c876e3852d73e612769c86f7b5c21025d606376a37a0a795d9f4004685",
+      "Arxiv220103724Preparation3Qubit.first_success": "2091da29c9394caa45dbeb0cb39b041b77b439087b9a08195a959c020696d4df",
+      "Arxiv220103724Preparation3Qubit.one_criterion": "484631b4b01747e90d2853517808314c3856a79a008883f6277d6cb5574c562d",
+      "Arxiv220103724Preparation3Qubit.ordered_conversion": "f4eabbdad96fa3d16ac0d4fd8e1d378a88a9112a25e856299e4afc5cd05cbc40",
+      "Arxiv220103724Preparation3Qubit.preparation_words": "4d691af70ad8fa7c9523b55154f443f637dce0be4f6304106056b24a0368bc93",
+      "Arxiv220103724Preparation3Qubit.real_line_conversion": "5dfc96221c380c9257c12cd71761c95744edbeeabab58e3448159191ced1356f",
+      "Arxiv220103724Preparation3Qubit.scalar_reduction": "7c42eb35f116a64a69bddb7a8347d9ef3e7e0cc55cca3ff3281d91e80dddef30",
+      "Arxiv220103724Preparation3Qubit.spectral_criteria": "e965d58ef2f3ed09894cbe1ca709651044706d71e0a7c5211279be43decb6ea5",
+      "Arxiv220103724Preparation3Qubit.two_criteria": "562e835b3fcba81e17808dd1fc792c72c7f7c66a47271e4240c2a19bf2e11d55",
+      "Arxiv220103724Preparation3Qubit.zero_criterion": "ca80d622896885e1844c92a87b54a7acd8b4fe8cb43cf762a4f9dbbfbc176673"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "Arxiv220103724Preparation3Qubit"
+}

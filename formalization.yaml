@@ -1,0 +1,368 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: Three controlled-Z gates are optimal for converting between real three-qubit states on a line
+  description: For each labeled line and each ordered pair of real three-qubit unit vectors, single-qubit rotations and at most three controlled-Z gates give exact equality including sign. The gate order may depend on the pair. Conversion from 000 to W requires three gates even with all pairs available. The formalization also gives exact tests for shorter words and classifies the 18 universal three-gate preparation words out of 27. Lean proves all 13 compared statements. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/three-gates-for-real-three-qubit-conversion
+  authors:
+    - Tyler B. Hughes
+  license: Apache-2.0
+  responsible_maintainers:
+    - Tyler B. Hughes
+classification:
+  arxiv:
+    - quant-ph
+  msc2020:
+    - 81P68
+sources:
+  - title: Three controlled-Z gates are optimal for converting between real three-qubit states on a line
+    authors:
+      - Tyler B. Hughes
+    id: https://mathdiscoveries.org/results/three-gates-for-real-three-qubit-conversion
+    type: original-proof
+    location: https://mathdiscoveries.org/results/three-gates-for-real-three-qubit-conversion
+    relationship: other
+    author_endorsement: participated
+    note: Companion archive page. Generated and checked by AI systems. No human mathematician has yet refereed the proof.
+  - title: Preparation of 3-qubit states
+    authors:
+      - Perdomo
+      - Castaneda
+      - Vogeler
+    id: https://arxiv.org/abs/2201.03724
+    type: paper
+    location: arXiv:2201.03724v1, section 1, page 2
+    relationship: background
+    author_endorsement: n/a
+    note: The original conjecture concerns preparation from 000.
+  - title: Every real three-qubit state can be prepared with rotations and three CZ gates
+    authors:
+      - Jean-Philippe Bruneton and contributors
+    id: https://openquantumproblems.com/research/real-three-qubit-states-three-cz.pdf
+    type: paper
+    location: Theorems 4 and 5, Corollary 6, sections 7 and 9
+    relationship: background
+    author_endorsement: n/a
+    note: Prior preparation result and the question about triangle orders.
+  - title: Optimal number of controlled-NOT gates to generate a three-qubit state
+    id: arXiv:0711.4021
+    type: paper
+    location: https://arxiv.org/abs/0711.4021
+    relationship: background
+    author_endorsement: not-contacted
+    note: Background prior-work reference surfaced in litsearch.
+    authors:
+      - Žnidarič
+      - Giraud
+      - Georgeot
+  - title: Quantum circuit for three-qubit random states
+    id: arXiv:0903.4109
+    type: paper
+    location: https://arxiv.org/abs/0903.4109
+    relationship: background
+    author_endorsement: not-contacted
+    note: Background prior-work reference surfaced in litsearch.
+  - title: Quantum-state preparation with universal gate decompositions
+    id: arXiv:1003.5760
+    type: paper
+    location: https://arxiv.org/abs/1003.5760
+    relationship: background
+    author_endorsement: not-contacted
+    note: Background prior-work reference surfaced in litsearch.
+  - title: Geometric local invariants and pure three-qubit states
+    id: arXiv:1102.4222
+    type: paper
+    location: https://arxiv.org/abs/1102.4222
+    relationship: background
+    author_endorsement: not-contacted
+    note: Background prior-work reference surfaced in litsearch.
+  - title: Decomposition of orthogonal matrix and synthesis of two-qubit and three-qubit orthogonal gates
+    id: arXiv:1203.0722
+    type: paper
+    location: https://arxiv.org/abs/1203.0722
+    relationship: background
+    author_endorsement: not-contacted
+    note: Background prior-work reference surfaced in litsearch.
+    authors:
+      - Wei
+      - Di
+  - title: The rebit three-tangle and its relation to two-qubit entanglement
+    id: arXiv:1402.2219
+    type: paper
+    location: https://arxiv.org/abs/1402.2219
+    relationship: background
+    author_endorsement: not-contacted
+    note: Background prior-work reference surfaced in litsearch.
+  - title: Quantum circuits for isometries
+    id: arXiv:1501.06911
+    type: paper
+    location: https://arxiv.org/abs/1501.06911
+    relationship: background
+    author_endorsement: not-contacted
+    note: Background prior-work reference surfaced in litsearch.
+  - title: On Local Unitary Equivalence of Two and Three-qubit States
+    id: arXiv:1707.03934
+    type: paper
+    location: https://arxiv.org/abs/1707.03934
+    relationship: background
+    author_endorsement: not-contacted
+    note: Background prior-work reference surfaced in litsearch.
+  - title: Entanglement types for two-qubit states with real amplitudes
+    id: arXiv:1903.01940
+    type: paper
+    location: https://arxiv.org/abs/1903.01940
+    relationship: background
+    author_endorsement: not-contacted
+    note: Background prior-work reference surfaced in litsearch.
+  - title: Partition of 3-qubits using local gates
+    id: arXiv:1904.01999
+    type: paper
+    location: https://arxiv.org/abs/1904.01999
+    relationship: background
+    author_endorsement: not-contacted
+    note: Background prior-work reference surfaced in litsearch.
+  - title: Four qubits generated by Clifford gates
+    id: arXiv:2004.08720
+    type: paper
+    location: https://arxiv.org/abs/2004.08720
+    relationship: background
+    author_endorsement: not-contacted
+    note: Background prior-work reference surfaced in litsearch.
+  - title: Controlled not connectivity in the Clifford group
+    id: arXiv:2008.04714
+    type: paper
+    location: https://arxiv.org/abs/2008.04714
+    relationship: background
+    author_endorsement: not-contacted
+    note: Background prior-work reference surfaced in litsearch.
+  - title: Five-qubit states generated by Clifford gates
+    id: arXiv:2210.17034
+    type: paper
+    location: https://arxiv.org/abs/2210.17034
+    relationship: background
+    author_endorsement: not-contacted
+    note: Background prior-work reference surfaced in litsearch.
+  - title: Preparing general mixed quantum states on quantum computers
+    id: arXiv:2402.04212
+    type: paper
+    location: https://arxiv.org/abs/2402.04212
+    relationship: background
+    author_endorsement: not-contacted
+    note: Background prior-work reference surfaced in litsearch.
+  - title: Quantum phase estimation with optimal confidence interval using three control qubits
+    id: arXiv:2601.16474
+    type: paper
+    location: https://arxiv.org/abs/2601.16474
+    relationship: background
+    author_endorsement: not-contacted
+    note: Background prior-work reference surfaced in litsearch.
+  - title: 'Three-qubit-state preparation: Classification and explicit circuits'
+    id: arXiv:2603.00845
+    authors:
+      - Yonghae Lee
+      - Taewan Kim
+    type: paper
+    location: https://arxiv.org/abs/2603.00845
+    relationship: background
+    author_endorsement: not-contacted
+    note: Preparation circuits for five types of complex three-qubit states.
+  - title: On local invariants of pure three-qubit states
+    id: arXiv:quant-ph/0001116
+    type: paper
+    location: https://arxiv.org/abs/quant-ph/0001116
+    relationship: background
+    author_endorsement: not-contacted
+    note: Background prior-work reference surfaced in litsearch.
+  - title: Generalized Schmidt Decomposition and Classification of Three-Quantum-Bit States
+    id: arXiv:quant-ph/0003050
+    type: paper
+    location: https://arxiv.org/abs/quant-ph/0003050
+    relationship: background
+    author_endorsement: not-contacted
+    note: Background prior-work reference surfaced in litsearch.
+  - title: LU transformation invariant operators and LU transformation invariant
+    id: arXiv:quant-ph/0702046
+    type: paper
+    location: https://arxiv.org/abs/quant-ph/0702046
+    relationship: background
+    author_endorsement: not-contacted
+    note: Background prior-work reference surfaced in litsearch.
+  - title: Preparing general mixed quantum states on quantum computers
+    id: doi:10.1007/s11128-026-05299-7
+    type: paper
+    location: https://doi.org/10.1007/s11128-026-05299-7
+    relationship: background
+    author_endorsement: not-contacted
+    note: Background prior-work reference surfaced in litsearch.
+  - title: 'Quantum Computation and Quantum Information: 10th Anniversary Edition'
+    id: doi:10.1017/cbo9780511976667
+    type: book
+    location: https://doi.org/10.1017/cbo9780511976667
+    relationship: background
+    author_endorsement: not-contacted
+    note: Background prior-work reference surfaced in litsearch.
+  - title: Canonical representation of three-qubit states with real amplitudes
+    id: doi:10.1088/1751-8121/ac2e27
+    type: paper
+    location: https://doi.org/10.1088/1751-8121/ac2e27
+    relationship: background
+    author_endorsement: not-contacted
+    note: Background prior-work reference surfaced in litsearch.
+  - title: 'Three-qubit-state preparation: Classification and explicit circuits'
+    id: doi:10.1103/5bw6-339b
+    type: paper
+    location: https://doi.org/10.1103/5bw6-339b
+    relationship: background
+    author_endorsement: not-contacted
+    note: Background prior-work reference surfaced in litsearch.
+  - title: Clifford 3-qubit states
+    id: doi:10.1142/s0219749920500045
+    type: paper
+    location: https://doi.org/10.1142/s0219749920500045
+    relationship: background
+    author_endorsement: not-contacted
+    note: Background prior-work reference surfaced in litsearch.
+  - title: Quantum phase estimation with optimal confidence interval using three control qubits
+    id: doi:10.22331/q-2026-08-19-2193
+    type: paper
+    location: https://doi.org/10.22331/q-2026-08-19-2193
+    relationship: background
+    author_endorsement: not-contacted
+    note: Background prior-work reference surfaced in litsearch.
+  - title: A Unified Benchmark for Exact Dense Quantum State Preparation
+    id: doi:10.3390/info17111148
+    type: paper
+    location: https://doi.org/10.3390/info17111148
+    relationship: background
+    author_endorsement: not-contacted
+    note: Background prior-work reference surfaced in litsearch.
+  - title: Optimal number of controlled-NOT gates to generate a three-qubit state
+    authors:
+      - Marko Žnidarič
+      - Olivier Giraud
+      - Bertrand Georgeot
+    id: doi:10.1103/PhysRevA.77.032320
+    type: paper
+    location: https://doi.org/10.1103/PhysRevA.77.032320
+    relationship: background
+    author_endorsement: not-contacted
+    note: Complex states. Three gates prepare every state and four convert between any two.
+  - title: Quantum circuits for isometries
+    authors:
+      - Raban Iten
+      - Roger Colbeck
+      - Ivan Kukuljan
+      - Jonathan Home
+      - Matthias Christandl
+    id: doi:10.1103/PhysRevA.93.032318
+    type: paper
+    location: https://doi.org/10.1103/PhysRevA.93.032318
+    relationship: background
+    author_endorsement: not-contacted
+    note: Two controlled-NOT gates suffice for an isometry from one qubit to two.
+  - title: A novel approach to state-to-state transformation in quantum computing
+    authors:
+      - Artyom M. Grigoryan
+      - Alexis A. Gomez
+      - Sos S. Agaian
+    id: doi:10.3390/info16080689
+    type: paper
+    location: https://doi.org/10.3390/info16080689
+    relationship: background
+    author_endorsement: not-contacted
+    note: Example 8 converts one real three-qubit state to another with seven controlled rotations and one phase gate.
+  - title: Algorithms in real algebraic geometry
+    authors:
+      - Saugata Basu
+      - Richard Pollack
+      - Marie-Françoise Roy
+    id: doi:10.1007/3-540-33099-2
+    type: book
+    location: https://doi.org/10.1007/3-540-33099-2
+    relationship: background
+    author_endorsement: not-contacted
+    note: Quantifier elimination over a real closed field, used in the written proof.
+  - title: Preparation of three-qubit states
+    authors:
+      - Oscar Perdomo
+      - Nelson Castaneda
+      - Roger Vogeler
+    id: doi:10.1142/S0219749924500461
+    type: paper
+    location: https://doi.org/10.1142/S0219749924500461
+    relationship: background
+    author_endorsement: not-contacted
+    note: Journal version of arXiv:2201.03724.
+lean:
+  version: leanprover/lean4:v4.35.0
+  mathlib_version: v4.35.0
+  target: Arxiv220103724Preparation3Qubit
+  challenge_file: Challenge.lean
+  solution_file: Solution.lean
+  comparator_config: comparator.json
+  verify_file: Arxiv220103724Preparation3Qubit/Verify.lean
+  sanity_file: Arxiv220103724Preparation3Qubit/Sanity.lean
+verification:
+  status: verified
+  compared_theorems: 13
+  exact_claims: 13
+  total_claims: 13
+  sorry_count: 0
+  native_decide_count: 0
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  human_refereed: false
+  disclosure: Generated and checked by AI systems. No human mathematician has yet refereed the proof.
+related_formalizations: []
+status:
+  scope: All 13 compared statements under their stated hypotheses, with no external assumptions.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: Lean 4 and Mathlib
+      tool_setup: Lean builds the proof library and prints the axioms used by all 13 compared library theorems.
+      prompting_notes: Formalize the supplied mathematical statements and proofs with kernel-checkable arguments.
+  spend_usd: not tracked
+  notes: "The human author built and operated the automated workflow and oversees release decisions. AI systems handled mathematical discovery, proof drafting and Lean 4 formalization. An AI system wrote the Lean code. Model identities for other discovery stages are not specified here. The Lean 4 kernel checked the implementation library during lake build. Verify.lean reported the axioms of the 13 library results. Challenge.lean contains the separate specification for the Palomar Comparator. Specific AI model names and versions are not included in this archive."
+fidelity:
+  divergences: The proofs use quaternion synthesis for matching two slices, polynomial sign projection for finite branching, and a scaled rotation chart for the cost-two neighborhood. All 13 statements retain their stated ranges.
+review:
+  status: unchecked
+  reviewers: []
+alignment:
+  namespace: Arxiv220103724Preparation3Qubit
+  theorems:
+    - name: real_line_conversion
+      informal: Every pair of signed real unit tensors admits conversion on each prescribed line with at most three CZs. No word of length at most two sends 000 to W even with unrestricted edges.
+    - name: ordered_conversion
+      informal: For signed real unit tensors on any labeled line ABC, AB,BC,BC works if the A radius does not increase. BC,BC,AB works if it does not decrease. BC,BC works at equality.
+    - name: spectral_criteria
+      informal: For signed real unit tensors on any line ABC, AB,BC,BC works exactly when the squared target A radius is at most the source spectral limit. The reverse word has the criterion with endpoints exchanged.
+    - name: distance_three_region
+      informal: The centers 000 and W are normalized. For real unit endpoints at summed Euclidean distance strictly below 1/3 from this pair the unrestricted minimum is three.
+    - name: distance_two_region
+      informal: The sample vectors (1,2,3,4,5,6,7,8) and (1,2,3,−4,5,6,−7,8), each divided by √204, are normalized. A positive sum-metric radius about this pair gives unrestricted minimum two throughout the open ball of real unit endpoints.
+    - name: zero_criterion
+      informal: For signed real unit tensors the empty CZ word works exactly when all three signed YY correlations and the complex product agree.
+    - name: one_criterion
+      informal: For signed real unit tensors on any line ABC, one BC gate works exactly when the A radii agree and either equal one or are below one with a successful frame trace test. In the latter radius range with equal radii, frames exist and every allowed frame pair gives the same decision.
+    - name: affine_traces
+      informal: For positively oriented orthonormal frames the two traces are affine in cosine and sine of v+u and v−u respectively for all real u and v.
+    - name: two_criteria
+      informal: For signed real unit tensors on any line ABC, BC,BC works exactly at equal A radii. AB,BC works exactly when the two initial angles satisfy the direction constraint and the remaining BC test for some choice of those angles.
+    - name: scalar_reduction
+      informal: Each labeling admits uniform finite polynomial branches for signed real unit endpoints. The local, single and repeated tests use scalar zero. When every spectator radius differs, the distinct test is equivalent to existence of a passing scalar.
+    - name: finite_root_test
+      informal: For algebraic real unit endpoints and any finite branch list the specialized coefficients are algebraic. A finite algebraic sample covering roots of nonzero polynomials and gaps exists. Every covering sample suffices for the existential sign test.
+    - name: first_success
+      informal: For signed real unit tensors and a natural number n, unrestricted cost n is equivalent to n at most three, rejection at every smaller count and acceptance at n if n is below three.
+    - name: preparation_words
+      informal: Of the 27 ordered CZ triples, exactly the 18 whose first two edges differ prepare every real unit target from 000 with rotations. These include all six triangles.

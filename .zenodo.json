@@ -1,0 +1,197 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Three controlled-Z gates are optimal for converting between real three-qubit states on a line",
+  "description": "For each labeled line and each ordered pair of real three-qubit unit vectors, single-qubit rotations and at most three controlled-Z gates give exact equality including sign. The gate order may depend on the pair. Conversion from 000 to W requires three gates even with all pairs available. The formalization also gives exact tests for shorter words and classifies the 18 universal three-gate preparation words out of 27. Lean proves all 13 compared statements. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "quantum circuits",
+    "real three-qubit states",
+    "controlled-Z gates",
+    "quant-ph",
+    "MSC 2020: 81P68"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/three-gates-for-real-three-qubit-conversion",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "arXiv:2201.03724",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "https://openquantumproblems.com/research/real-three-qubit-states-three-cz.pdf",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "arXiv:0711.4021",
+      "scheme": "arxiv",
+      "relation": "references"
+    },
+    {
+      "identifier": "arXiv:0903.4109",
+      "scheme": "arxiv",
+      "relation": "references"
+    },
+    {
+      "identifier": "arXiv:1003.5760",
+      "scheme": "arxiv",
+      "relation": "references"
+    },
+    {
+      "identifier": "arXiv:1102.4222",
+      "scheme": "arxiv",
+      "relation": "references"
+    },
+    {
+      "identifier": "arXiv:1203.0722",
+      "scheme": "arxiv",
+      "relation": "references"
+    },
+    {
+      "identifier": "arXiv:1402.2219",
+      "scheme": "arxiv",
+      "relation": "references"
+    },
+    {
+      "identifier": "arXiv:1501.06911",
+      "scheme": "arxiv",
+      "relation": "references"
+    },
+    {
+      "identifier": "arXiv:1707.03934",
+      "scheme": "arxiv",
+      "relation": "references"
+    },
+    {
+      "identifier": "arXiv:1903.01940",
+      "scheme": "arxiv",
+      "relation": "references"
+    },
+    {
+      "identifier": "arXiv:1904.01999",
+      "scheme": "arxiv",
+      "relation": "references"
+    },
+    {
+      "identifier": "arXiv:2004.08720",
+      "scheme": "arxiv",
+      "relation": "references"
+    },
+    {
+      "identifier": "arXiv:2008.04714",
+      "scheme": "arxiv",
+      "relation": "references"
+    },
+    {
+      "identifier": "arXiv:2210.17034",
+      "scheme": "arxiv",
+      "relation": "references"
+    },
+    {
+      "identifier": "arXiv:2402.04212",
+      "scheme": "arxiv",
+      "relation": "references"
+    },
+    {
+      "identifier": "arXiv:2601.16474",
+      "scheme": "arxiv",
+      "relation": "references"
+    },
+    {
+      "identifier": "arXiv:2603.00845",
+      "scheme": "arxiv",
+      "relation": "references"
+    },
+    {
+      "identifier": "arXiv:quant-ph/0001116",
+      "scheme": "arxiv",
+      "relation": "references"
+    },
+    {
+      "identifier": "arXiv:quant-ph/0003050",
+      "scheme": "arxiv",
+      "relation": "references"
+    },
+    {
+      "identifier": "arXiv:quant-ph/0702046",
+      "scheme": "arxiv",
+      "relation": "references"
+    },
+    {
+      "identifier": "10.1007/s11128-026-05299-7",
+      "scheme": "doi",
+      "relation": "references"
+    },
+    {
+      "identifier": "10.1017/cbo9780511976667",
+      "scheme": "doi",
+      "relation": "references"
+    },
+    {
+      "identifier": "10.1088/1751-8121/ac2e27",
+      "scheme": "doi",
+      "relation": "references"
+    },
+    {
+      "identifier": "10.1103/5bw6-339b",
+      "scheme": "doi",
+      "relation": "references"
+    },
+    {
+      "identifier": "10.1142/s0219749920500045",
+      "scheme": "doi",
+      "relation": "references"
+    },
+    {
+      "identifier": "10.22331/q-2026-08-19-2193",
+      "scheme": "doi",
+      "relation": "references"
+    },
+    {
+      "identifier": "10.3390/info17111148",
+      "scheme": "doi",
+      "relation": "references"
+    },
+    {
+      "identifier": "10.1103/PhysRevA.77.032320",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1103/PhysRevA.93.032318",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.3390/info16080689",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/3-540-33099-2",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1142/S0219749924500461",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems."
+}
