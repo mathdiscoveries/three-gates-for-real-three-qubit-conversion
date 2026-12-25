@@ -1,0 +1,165 @@
+{
+  "checks": [
+    {
+      "detail": "[1, 2, 3, -4, 5, 6, -7, 8]",
+      "name": "target",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "strict",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mirror",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mirror_correlations",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "w",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "w_symmetric",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "jacobian": {
+      "auxiliary": false,
+      "key": "jacobian",
+      "note": "Determinant of the source and seven derivatives",
+      "ratio": null,
+      "raw": "-37235712",
+      "tex": "-37{,}235{,}712",
+      "word": null
+    },
+    "norm": {
+      "auxiliary": false,
+      "key": "norm",
+      "note": "Squared length of both vectors",
+      "ratio": null,
+      "raw": "204",
+      "tex": "204",
+      "word": "two hundred four"
+    },
+    "phaseim": {
+      "auxiliary": false,
+      "key": "phaseim",
+      "note": "Imaginary part of the phase product",
+      "ratio": null,
+      "raw": "2304",
+      "tex": "2304",
+      "word": "two thousand three hundred four"
+    },
+    "phasere": {
+      "auxiliary": false,
+      "key": "phasere",
+      "note": "Real part of the phase product",
+      "ratio": null,
+      "raw": "40272",
+      "tex": "40{,}272",
+      "word": "forty thousand two hundred seventy-two"
+    },
+    "radius": {
+      "auxiliary": false,
+      "key": "radius",
+      "note": "Squared radius of W at each qubit",
+      "ratio": null,
+      "raw": "1/9",
+      "tex": "1/9",
+      "word": null
+    },
+    "reach": {
+      "auxiliary": false,
+      "key": "reach",
+      "note": "Largest squared radius after one gate from W",
+      "ratio": null,
+      "raw": "5/9",
+      "tex": "5/9",
+      "word": null
+    },
+    "universal": {
+      "auxiliary": false,
+      "key": "universal",
+      "note": "Words whose first two pairs differ",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "words": {
+      "auxiliary": false,
+      "key": "words",
+      "note": "Ordered three-gate words",
+      "ratio": null,
+      "raw": "27",
+      "tex": "27",
+      "word": "twenty-seven"
+    },
+    "x0": {
+      "auxiliary": false,
+      "key": "x0",
+      "note": "Marginal determinant of qubit 0",
+      "ratio": null,
+      "raw": "80",
+      "tex": "80",
+      "word": "eighty"
+    },
+    "x1": {
+      "auxiliary": false,
+      "key": "x1",
+      "note": "Marginal determinant of qubit 1",
+      "ratio": null,
+      "raw": "272",
+      "tex": "272",
+      "word": "two hundred seventy-two"
+    },
+    "x2": {
+      "auxiliary": false,
+      "key": "x2",
+      "note": "Marginal determinant of qubit 2",
+      "ratio": null,
+      "raw": "320",
+      "tex": "320",
+      "word": "three hundred twenty"
+    },
+    "y0": {
+      "auxiliary": false,
+      "key": "y0",
+      "note": "Marginal determinant of qubit 0",
+      "ratio": null,
+      "raw": "8784",
+      "tex": "8784",
+      "word": "eight thousand seven hundred eighty-four"
+    },
+    "y1": {
+      "auxiliary": false,
+      "key": "y1",
+      "note": "Marginal determinant of qubit 1",
+      "ratio": null,
+      "raw": "9044",
+      "tex": "9044",
+      "word": "nine thousand forty-four"
+    },
+    "y2": {
+      "auxiliary": false,
+      "key": "y2",
+      "note": "Marginal determinant of qubit 2",
+      "ratio": null,
+      "raw": "3924",
+      "tex": "3924",
+      "word": "three thousand nine hundred twenty-four"
+    }
+  }
+}

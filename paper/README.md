@@ -1,0 +1,22 @@
+# Programs of the paper
+
+These are the programs of the paper, with the files they read and write. The Lean proofs are in the folder above.
+
+| Program | What it does | Named in | Time |
+| --- | --- | --- | --- |
+| `paper/compute.py` | Exact integer checks of the two worked pairs and the orientation example. | not named in the text | 1 s |
+| `paper/figures/make_figure.py` | Draw the conversion circuit and the reach of one gate from W. | not named in the text | 19 s |
+
+## How to run
+
+Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files again byte for byte. Pictures were not compared: they, their file sizes and their checksums depend on the drawing library.
+They need Python 3 and matplotlib.
+
+These files belong to the edition 2026-12-24-v5 of the paper.
+
+## Checksums
+
+`SHA256SUMS` lists every file here; check with `shasum -a 256 -c SHA256SUMS`. These files are copies that differ from the originals the paper was built with:
+
+- `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `e3c87534a1d08c8edbe5b63a2b74c63f2ea7f10dc43b794a072170e818a5f79f`; of this copy: `cdf37157d62e687aee00bb0a8045e2ca8fc266ed20fd1bfc4688beec6d3f9f95`.
+- `ouropen_emit.py`: internal names in comments and messages are neutral, and the output always goes beside the script. SHA-256 of the original: `f5a947a8a647e84e2a21dee47c8337de977d36fbbb3e87255c241f7c8753f99d`; of this copy: `941c61859267edf4387ad4a1dba83687dce4241a965b7f071ce4a191ed51f254`.
