@@ -18,11 +18,11 @@ sources:
     authors:
       - Tyler B. Hughes
     id: "https://doi.org/10.5281/zenodo.25615015"
-    type: original-proof
+    type: paper
     location: "https://doi.org/10.5281/zenodo.25615015"
-    relationship: other
+    relationship: formalizes
     author_endorsement: participated
-    note: "Companion archive page. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/three-gates-for-real-three-qubit-conversion."
+    note: "Companion paper. First presents the arbitrary-input conversion results on any labeled line (real_line_conversion, ordered_conversion, spectral_criteria, distance_three_region, distance_two_region, zero_criterion, one_criterion, affine_traces, two_criteria, scalar_reduction, finite_root_test, and first_success), while preparation_words adapts the fixed-source preparation results of Bruneton et al. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/three-gates-for-real-three-qubit-conversion."
   - title: Preparation of 3-qubit states
     authors:
       - Perdomo
@@ -40,9 +40,9 @@ sources:
     id: https://openquantumproblems.com/research/real-three-qubit-states-three-cz.pdf
     type: paper
     location: Theorems 4 and 5, Corollary 6, sections 7 and 9
-    relationship: background
+    relationship: adapts
     author_endorsement: n/a
-    note: Prior preparation result and the question about triangle orders.
+    note: Prior fixed-source preparation result from 000, the 000-to-W lower bound, and the question about triangle orders; preparation_words adapts Theorems 4 and 5 and Corollary 6 to classify all 18 universal three-gate preparation words out of 27.
   - title: How many CNOT gates does it take to generate a three-qubit state?
     authors:
       - Marko Žnidarič
