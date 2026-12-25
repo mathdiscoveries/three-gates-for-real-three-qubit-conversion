@@ -138,11 +138,6 @@
       "relation": "references"
     },
     {
-      "identifier": "10.1007/s11128-026-05299-7",
-      "scheme": "doi",
-      "relation": "references"
-    },
-    {
       "identifier": "10.1017/cbo9780511976667",
       "scheme": "doi",
       "relation": "references"
@@ -153,17 +148,7 @@
       "relation": "references"
     },
     {
-      "identifier": "10.1103/5bw6-339b",
-      "scheme": "doi",
-      "relation": "references"
-    },
-    {
       "identifier": "10.1142/s0219749920500045",
-      "scheme": "doi",
-      "relation": "references"
-    },
-    {
-      "identifier": "10.22331/q-2026-08-19-2193",
       "scheme": "doi",
       "relation": "references"
     },
@@ -171,16 +156,6 @@
       "identifier": "10.3390/info17111148",
       "scheme": "doi",
       "relation": "references"
-    },
-    {
-      "identifier": "10.1103/PhysRevA.77.032320",
-      "relation": "references",
-      "scheme": "doi"
-    },
-    {
-      "identifier": "10.1103/PhysRevA.93.032318",
-      "relation": "references",
-      "scheme": "doi"
     },
     {
       "identifier": "10.3390/info16080689",

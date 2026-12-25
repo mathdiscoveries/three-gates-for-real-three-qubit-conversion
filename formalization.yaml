@@ -44,16 +44,16 @@ sources:
     author_endorsement: n/a
     note: Prior preparation result and the question about triangle orders.
   - title: Optimal number of controlled-NOT gates to generate a three-qubit state
+    authors:
+      - Marko Žnidarič
+      - Olivier Giraud
+      - Bertrand Georgeot
     id: arXiv:0711.4021
     type: paper
     location: https://arxiv.org/abs/0711.4021
     relationship: background
     author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch.
-    authors:
-      - Žnidarič
-      - Giraud
-      - Georgeot
+    note: Complex states. Three gates prepare every state and four convert between any two. Journal version doi:10.1103/PhysRevA.77.032320.
   - title: Quantum circuit for three-qubit random states
     id: arXiv:0903.4109
     type: paper
@@ -93,12 +93,18 @@ sources:
     author_endorsement: not-contacted
     note: Background prior-work reference surfaced in litsearch.
   - title: Quantum circuits for isometries
+    authors:
+      - Raban Iten
+      - Roger Colbeck
+      - Ivan Kukuljan
+      - Jonathan Home
+      - Matthias Christandl
     id: arXiv:1501.06911
     type: paper
     location: https://arxiv.org/abs/1501.06911
     relationship: background
     author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch.
+    note: Two controlled-NOT gates suffice for an isometry from one qubit to two. Journal version doi:10.1103/PhysRevA.93.032318.
   - title: On Local Unitary Equivalence of Two and Three-qubit States
     id: arXiv:1707.03934
     type: paper
@@ -147,14 +153,14 @@ sources:
     location: https://arxiv.org/abs/2402.04212
     relationship: background
     author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch.
+    note: Background prior-work reference surfaced in litsearch. Journal version doi:10.1007/s11128-026-05299-7.
   - title: Quantum phase estimation with optimal confidence interval using three control qubits
     id: arXiv:2601.16474
     type: paper
     location: https://arxiv.org/abs/2601.16474
     relationship: background
     author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch.
+    note: Background prior-work reference surfaced in litsearch. Journal version doi:10.22331/q-2026-08-19-2193.
   - title: 'Three-qubit-state preparation: Classification and explicit circuits'
     id: arXiv:2603.00845
     authors:
@@ -164,7 +170,7 @@ sources:
     location: https://arxiv.org/abs/2603.00845
     relationship: background
     author_endorsement: not-contacted
-    note: Preparation circuits for five types of complex three-qubit states.
+    note: Preparation circuits for five types of complex three-qubit states. Journal version doi:10.1103/5bw6-339b.
   - title: On local invariants of pure three-qubit states
     id: arXiv:quant-ph/0001116
     type: paper
@@ -186,13 +192,6 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: Background prior-work reference surfaced in litsearch.
-  - title: Preparing general mixed quantum states on quantum computers
-    id: doi:10.1007/s11128-026-05299-7
-    type: paper
-    location: https://doi.org/10.1007/s11128-026-05299-7
-    relationship: background
-    author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch.
   - title: 'Quantum Computation and Quantum Information: 10th Anniversary Edition'
     id: doi:10.1017/cbo9780511976667
     type: book
@@ -206,25 +205,11 @@ sources:
     location: https://doi.org/10.1088/1751-8121/ac2e27
     relationship: background
     author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch.
-  - title: 'Three-qubit-state preparation: Classification and explicit circuits'
-    id: doi:10.1103/5bw6-339b
-    type: paper
-    location: https://doi.org/10.1103/5bw6-339b
-    relationship: background
-    author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch.
+    note: Background prior-work reference surfaced in litsearch. Preprint arXiv:2012.14031.
   - title: Clifford 3-qubit states
     id: doi:10.1142/s0219749920500045
     type: paper
     location: https://doi.org/10.1142/s0219749920500045
-    relationship: background
-    author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch.
-  - title: Quantum phase estimation with optimal confidence interval using three control qubits
-    id: doi:10.22331/q-2026-08-19-2193
-    type: paper
-    location: https://doi.org/10.22331/q-2026-08-19-2193
     relationship: background
     author_endorsement: not-contacted
     note: Background prior-work reference surfaced in litsearch.
@@ -235,30 +220,6 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: Background prior-work reference surfaced in litsearch.
-  - title: Optimal number of controlled-NOT gates to generate a three-qubit state
-    authors:
-      - Marko Žnidarič
-      - Olivier Giraud
-      - Bertrand Georgeot
-    id: doi:10.1103/PhysRevA.77.032320
-    type: paper
-    location: https://doi.org/10.1103/PhysRevA.77.032320
-    relationship: background
-    author_endorsement: not-contacted
-    note: Complex states. Three gates prepare every state and four convert between any two.
-  - title: Quantum circuits for isometries
-    authors:
-      - Raban Iten
-      - Roger Colbeck
-      - Ivan Kukuljan
-      - Jonathan Home
-      - Matthias Christandl
-    id: doi:10.1103/PhysRevA.93.032318
-    type: paper
-    location: https://doi.org/10.1103/PhysRevA.93.032318
-    relationship: background
-    author_endorsement: not-contacted
-    note: Two controlled-NOT gates suffice for an isometry from one qubit to two.
   - title: A novel approach to state-to-state transformation in quantum computing
     authors:
       - Artyom M. Grigoryan

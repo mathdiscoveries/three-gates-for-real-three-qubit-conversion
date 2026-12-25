@@ -94,7 +94,7 @@ The code is distributed under the [Apache 2.0 license](LICENSE).
 - [LU transformation invariant operators and LU transformation invariant](https://arxiv.org/abs/quant-ph/0702046) (arXiv:quant-ph/0702046)
 - [Preparing general mixed quantum states on quantum computers](https://doi.org/10.1007/s11128-026-05299-7) (doi:10.1007/s11128-026-05299-7)
 - [Quantum Computation and Quantum Information: 10th Anniversary Edition](https://doi.org/10.1017/cbo9780511976667) (doi:10.1017/cbo9780511976667)
-- [Canonical representation of three-qubit states with real amplitudes](https://doi.org/10.1088/1751-8121/ac2e27) (doi:10.1088/1751-8121/ac2e27)
+- [Canonical representation of three-qubit states with real amplitudes](https://doi.org/10.1088/1751-8121/ac2e27) (doi:10.1088/1751-8121/ac2e27, arXiv:2012.14031)
 - [Three-qubit-state preparation: Classification and explicit circuits](https://doi.org/10.1103/5bw6-339b) (doi:10.1103/5bw6-339b)
 - [Clifford 3-qubit states](https://doi.org/10.1142/s0219749920500045) (doi:10.1142/s0219749920500045)
 - [Quantum phase estimation with optimal confidence interval using three control qubits](https://doi.org/10.22331/q-2026-08-19-2193) (doi:10.22331/q-2026-08-19-2193)
