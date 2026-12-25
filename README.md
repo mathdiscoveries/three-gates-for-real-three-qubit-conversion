@@ -2,7 +2,7 @@
 
 > Generated and checked by AI systems. No human mathematician has yet refereed the proof.
 
-For each labeled line and each ordered pair of real three-qubit unit vectors, single-qubit rotations and at most three controlled-Z gates give exact equality including sign. The gate order may depend on the pair. Conversion from 000 to W requires three gates even with all pairs available. The formalization also gives exact tests for shorter words and classifies the 18 universal three-gate preparation words out of 27.
+For each labeled line and each ordered pair of real three-qubit unit vectors, single-qubit rotations and at most three controlled-Z gates give exact equality including sign. The gate order may depend on the pair. Conversion from 000 to W requires three gates even with all pairs available. The formalization also gives exact tests for shorter words and classifies the 18 universal three-gate preparation words out of 27. That classification follows from results of an earlier note led by J.-P. Bruneton.
 
 The [finding](https://mathdiscoveries.org/results/three-gates-for-real-three-qubit-conversion) extends the preparation problem in
 [Perdomo, Castaneda and Vogeler](https://arxiv.org/abs/2201.03724). The [Open Quantum Problems note](https://openquantumproblems.com/research/real-three-qubit-states-three-cz.pdf)
@@ -68,12 +68,12 @@ The code is distributed under the [Apache 2.0 license](LICENSE).
 - Žnidarič, Giraud, Georgeot, [Optimal number of controlled-NOT gates to generate a three-qubit state](https://doi.org/10.1103/PhysRevA.77.032320), Phys. Rev. A 77, 032320. Complex states, with four gates between any two.
 - Iten, Colbeck, Kukuljan, Home, Christandl, [Quantum circuits for isometries](https://doi.org/10.1103/PhysRevA.93.032318), Phys. Rev. A 93, 032318
 - Grigoryan, Gomez, Agaian, [A novel approach to state-to-state transformation in quantum computing](https://doi.org/10.3390/info16080689), Information 16, 689
-- Lee, Kim, [Three-qubit-state preparation: Classification and explicit circuits](https://arxiv.org/abs/2603.00845), Phys. Rev. A 113, 062444 (doi:10.1103/5bw6-339b)
+- Lee, Kim, [Three-qubit-state preparation: Classification and explicit circuits](https://doi.org/10.1103/5bw6-339b), Phys. Rev. A 113, 062444
 - Basu, Pollack, Roy, [Algorithms in real algebraic geometry](https://doi.org/10.1007/3-540-33099-2), Springer 2006
 - Perdomo, Castaneda, Vogeler, [Preparation of three-qubit states](https://doi.org/10.1142/S0219749924500461), Int. J. Quantum Inf. 23, 2450046
 - Perdomo, Castaneda, Vogeler, [Preparation of 3-qubit states](https://arxiv.org/abs/2201.03724)
 - Jean-Philippe Bruneton and contributors, [Every real three-qubit state can be prepared with rotations and three CZ gates](https://openquantumproblems.com/research/real-three-qubit-states-three-cz.pdf)
-- Žnidarič, Giraud, Georgeot, [Optimal number of controlled-NOT gates to generate a three-qubit state](https://arxiv.org/abs/0711.4021) (arXiv:0711.4021)
+- Žnidarič, Giraud, Georgeot, [How many CNOT gates does it take to generate a three-qubit state?](https://arxiv.org/abs/0711.4021), preprint of the first entry (arXiv:0711.4021)
 - [Quantum circuit for three-qubit random states](https://arxiv.org/abs/0903.4109) (arXiv:0903.4109)
 - [Quantum-state preparation with universal gate decompositions](https://arxiv.org/abs/1003.5760) (arXiv:1003.5760)
 - [Geometric local invariants and pure three-qubit states](https://arxiv.org/abs/1102.4222) (arXiv:1102.4222)

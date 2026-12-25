@@ -1,5 +1,7 @@
 # Correspondence with the written proof
 
+> This package omits the external script described here.
+
 All thirteen claims have proofs in the namespace `Arxiv220103724Preparation3Qubit`.
 The module column gives file names within that directory. In the polynomial
 projection rows, helper names belong to the nested namespace `QE`.
@@ -79,7 +81,9 @@ determine a function. The proof uses the following chain of results in `QE`.
 | Neighborhood for pairs | OpenMap, TwoRegion | `chart_open` uses the source component, finite-dimensional surjectivity and `HasStrictFDerivAt.map_nhds_eq_of_surj`. `ray.step`, `ray.gate` and `ray_chart` realize the scaled outputs. `ray_exact` absorbs a possible minus sign for unit endpoints. `dist_bound` and `distance_two_region` give exact cost two throughout a positive sum-metric neighborhood. |
 | Almost-everywhere consequence | Frequency | `exclude_cost` and `costs_not_ae` exclude each of costs two and three as an almost sure value under any measure positive on every nonempty relative open set of pairs. |
 
-The companion verification script checks examples and performs numerical
-synthesis. It is separate from the mathematical claims. Lean proves existence
+The companion script named at the end of `proof.md` is the external script in the
+record of the finding. It checks identities and examples exactly and then builds
+circuits numerically and compares their signed outputs. It is not part of this
+package and is separate from the mathematical claims. Lean proves existence
 and equivalences using exact arithmetic and analysis. The package does not
 implement numerical synthesis or executable root isolation.

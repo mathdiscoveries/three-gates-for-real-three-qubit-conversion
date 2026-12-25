@@ -305,8 +305,9 @@ theorem two_criteria (l : Line3) (x y : RealUnit3) :
   sorry
 
 /-- Each of the four tests admits a uniform finite list of algebraic branches.
-Only the distinct-edge test can need a scalar search, and that reduction
-applies once no repeated edge succeeds. -/
+The first three are evaluated at the scalar zero. The distinct-edge test
+is stated for endpoints that no repeated edge converts, and there it holds
+exactly when its branches accept some real scalar. -/
 theorem scalar_reduction (l : Line3) :
     ∃ B₀ B₁ B₂ B₃ : Branches, ∀ x y : RealUnit3,
       (zeroTest x y ↔ passes B₀ x y 0) ∧

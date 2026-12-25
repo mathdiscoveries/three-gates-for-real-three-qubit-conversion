@@ -1,8 +1,7 @@
 {
   "status": "PASS",
   "verify_file": "Arxiv220103724Preparation3Qubit/Verify.lean",
-  "declarations_verified": 448,
-  "axioms_stdout_sha256": "df861e763626aee06a2300ed7d70c771769fa4b87a8218f6df64ec7b284452bf",
+  "print_axioms_statements": 448,
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -52,7 +51,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 347,
+      "line": 348,
       "kind": "junk_value_api",
       "declaration": "Arxiv220103724Preparation3Qubit.preparation_words",
       "api": ".ncard",
@@ -204,6 +203,1769 @@
     },
     "errors": []
   },
+  "target": "Arxiv220103724Preparation3Qubit",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "Arxiv220103724Preparation3Qubit/Sanity.lean",
+  "source_files": 41,
+  "sources_sha256": "c02b8f4e52a3bdfb5a74510138d95a2786913de2f31e54d77a14b97bcfe1597d",
+  "per_file_sha256": {
+    "Arxiv220103724Preparation3Qubit.lean": "1956205e8a1344f3245ab886ce51ee6ed274f1487bb9f015f5eb4ac503231f75",
+    "Arxiv220103724Preparation3Qubit/Affine.lean": "dc507c15ee5a2e0b05f79af5f6fe357e0ac7a7acb60aacac29acb66d3208a5aa",
+    "Arxiv220103724Preparation3Qubit/Central.lean": "f6c1bb5e54829ba2d78ff0a9ae4fa43e87b1238ecd97e39c030ea1eb9c4bbb77",
+    "Arxiv220103724Preparation3Qubit/CircuitSigns.lean": "11cdb8f2afe1f7f87521f8b3b9e99505a2e3cd774cea43e51c54087bb53bef13",
+    "Arxiv220103724Preparation3Qubit/Definitions.lean": "cce2f0e635fe77f7b2b846d7e48957cc60752d5225a06355ab4d6cc7a4a6c89f",
+    "Arxiv220103724Preparation3Qubit/Differential.lean": "33262928e524dc6d88e8b22fe5dcc0d575ea1f6ef9a2ef8f068de23517e8a082",
+    "Arxiv220103724Preparation3Qubit/DoubleCoset.lean": "12c3386d2d9f3f40177a03dfb98bf4cfa954a35b2976f7ce40dc97dc7f46fb04",
+    "Arxiv220103724Preparation3Qubit/Eliminate.lean": "29fc6ef1e6f820400b2e03d27baa935b20da8fc27e7d4c65852ae5bf41c50472",
+    "Arxiv220103724Preparation3Qubit/Expectations.lean": "a68fc0264a702b6b66d8d215be80ae8147ce8a1c1ed544e9f82f28b53ff8d1ff",
+    "Arxiv220103724Preparation3Qubit/Four.lean": "0d66db644558a074caa7af925ed0d7cfa1946f3d76648060ecd83e65a8a7196c",
+    "Arxiv220103724Preparation3Qubit/FrameTest.lean": "3552950914e23f624848d0e7d1888054e5c4688256f68ab0a1545a3f34c89d0e",
+    "Arxiv220103724Preparation3Qubit/Frequency.lean": "8fc6dec19b1485ef47a557b9c41a4a1b91f7475b331e0621159904a71359f7b2",
+    "Arxiv220103724Preparation3Qubit/Gates.lean": "4babc98f3a89882f67311d6c68a41675e3a19487f9ee33ddbd030004d46a3fe3",
+    "Arxiv220103724Preparation3Qubit/Index.lean": "1c57d97ed1c3fbc1dc1b0506b2463d3c347683b424851d19c80bfa3b74430712",
+    "Arxiv220103724Preparation3Qubit/Jump.lean": "f8dfd02866ffce866b2e58228d73ec2db62bcdb8212bc3eac5894022b804bad6",
+    "Arxiv220103724Preparation3Qubit/Local.lean": "d6286f6509532eeb900119f36758bee3e5bf9294f181cd7cee79996f16573d99",
+    "Arxiv220103724Preparation3Qubit/Main.lean": "b03996cc7996c521ad931e67f899c6bf3e560f031a46af9bc79742ccb3f8bf3e",
+    "Arxiv220103724Preparation3Qubit/Matching.lean": "4066f4387ba8c72eade683e4e2db820afa47beed49ca33db936e61666495fca3",
+    "Arxiv220103724Preparation3Qubit/OpenMap.lean": "240df6f06a955b9d1b3f48fe1e1076efafa69d3d3a35b6ff19c867de4d337851",
+    "Arxiv220103724Preparation3Qubit/Orientation.lean": "b46af57004bf6b1456ad1355485694c1adda0bcf66733d3928c7207bac9c8bf0",
+    "Arxiv220103724Preparation3Qubit/Param.lean": "c3c946c3d54634fae31281f5c899ee934483e5b4c99f5124fa325c5b94e64d10",
+    "Arxiv220103724Preparation3Qubit/Patterns.lean": "e9030e3bef36d66fd086f2ca148045b62fa8872d7657cef8984d4a671f0726f2",
+    "Arxiv220103724Preparation3Qubit/Phase.lean": "e4f014ae20be40ceb23e90fa7e60926c5b0b8df6ffe102100cf27c1acfa02020",
+    "Arxiv220103724Preparation3Qubit/Preparation.lean": "460b1b3f1167f1ba85f368cd0ec523f2996950607c0e93b5f971052a15b543a7",
+    "Arxiv220103724Preparation3Qubit/Products.lean": "53bfc6223d2a5a3bd5d30d13307d3d0bb9f812163256dd11a8a5e7dd1ba8624a",
+    "Arxiv220103724Preparation3Qubit/Projection.lean": "767a132626fb33c816fae9f9d46394bd79e6248546c7ab8e0c916ade60d7cc2a",
+    "Arxiv220103724Preparation3Qubit/Query.lean": "d44bb0dcb9103aa9078dc502e221a80294dedbee37d9cfaeff66ebb03ea5b3aa",
+    "Arxiv220103724Preparation3Qubit/RankOne.lean": "621a6f30b1c4af136f885f54dc81aa557eb89dae1a96ac86f7082a534e71d95a",
+    "Arxiv220103724Preparation3Qubit/Region.lean": "547cd7af75d878ebbfe28bda84a883af84ac24a66e8c4bbfecff24e7741f0db3",
+    "Arxiv220103724Preparation3Qubit/Roots.lean": "fa792075d36d97f703d7a3f045977fdc724e349f65166b2dca5d67384e88f942",
+    "Arxiv220103724Preparation3Qubit/Sanity.lean": "6dc83880a48399cf5f82c78fca8bb6c2edbe9a411c36c99cc9b08a6d2f1f9098",
+    "Arxiv220103724Preparation3Qubit/Scalar.lean": "68d570d8340a9e044cc8cb1bc6633dff1e4b7743f0d1759c909ef9ffad7a0d1a",
+    "Arxiv220103724Preparation3Qubit/Sharp.lean": "63680399fdf725f56d7b5a8cc263185a793b80fb7f52aa19f28420ec69b43310",
+    "Arxiv220103724Preparation3Qubit/Short.lean": "68f7c48f7c0900c750dd2ef66890b61de431f62ccdcdd48ee98b3a7b24d2b9e2",
+    "Arxiv220103724Preparation3Qubit/Skew.lean": "36ef9792c9b03c76fb9ef07f9b29816617ec397d9063314dcae65acf8a38cd38",
+    "Arxiv220103724Preparation3Qubit/Slices.lean": "e2e3e0dab114ba9c9be3368ceb1685c5eda56e46c36ba1c41051cea4de61456d",
+    "Arxiv220103724Preparation3Qubit/Spectrum.lean": "22d8c36a206c3402fb9bc10ead6e36d6a408b020c4f7f547bdb17cef2f8d19b2",
+    "Arxiv220103724Preparation3Qubit/Spinors.lean": "a08e0a8d5f73f0f4eb4c501c81fd4b224bf37028f110dd62e572aedf5a267dc3",
+    "Arxiv220103724Preparation3Qubit/Stabilizer.lean": "b88c21b8ab020da3177c8400816f4f34df635161be4ef15d7841d013170914b8",
+    "Arxiv220103724Preparation3Qubit/TwoRegion.lean": "a354acb7e600005a450322df660e5706ec810be6a77593cc15db7a524179c89a",
+    "Arxiv220103724Preparation3Qubit/Verify.lean": "2029885e8e800a965a294298ff74b4b7635b67e14843526c55815de6bae1381c"
+  },
+  "inputs_sha256": {
+    "Arxiv220103724Preparation3Qubit/Verify.lean": "2029885e8e800a965a294298ff74b4b7635b67e14843526c55815de6bae1381c",
+    "Arxiv220103724Preparation3Qubit.lean": "1956205e8a1344f3245ab886ce51ee6ed274f1487bb9f015f5eb4ac503231f75",
+    "Arxiv220103724Preparation3Qubit/Affine.lean": "dc507c15ee5a2e0b05f79af5f6fe357e0ac7a7acb60aacac29acb66d3208a5aa",
+    "Arxiv220103724Preparation3Qubit/Central.lean": "f6c1bb5e54829ba2d78ff0a9ae4fa43e87b1238ecd97e39c030ea1eb9c4bbb77",
+    "Arxiv220103724Preparation3Qubit/CircuitSigns.lean": "11cdb8f2afe1f7f87521f8b3b9e99505a2e3cd774cea43e51c54087bb53bef13",
+    "Arxiv220103724Preparation3Qubit/Definitions.lean": "cce2f0e635fe77f7b2b846d7e48957cc60752d5225a06355ab4d6cc7a4a6c89f",
+    "Arxiv220103724Preparation3Qubit/Differential.lean": "33262928e524dc6d88e8b22fe5dcc0d575ea1f6ef9a2ef8f068de23517e8a082",
+    "Arxiv220103724Preparation3Qubit/DoubleCoset.lean": "12c3386d2d9f3f40177a03dfb98bf4cfa954a35b2976f7ce40dc97dc7f46fb04",
+    "Arxiv220103724Preparation3Qubit/Eliminate.lean": "29fc6ef1e6f820400b2e03d27baa935b20da8fc27e7d4c65852ae5bf41c50472",
+    "Arxiv220103724Preparation3Qubit/Expectations.lean": "a68fc0264a702b6b66d8d215be80ae8147ce8a1c1ed544e9f82f28b53ff8d1ff",
+    "Arxiv220103724Preparation3Qubit/Four.lean": "0d66db644558a074caa7af925ed0d7cfa1946f3d76648060ecd83e65a8a7196c",
+    "Arxiv220103724Preparation3Qubit/FrameTest.lean": "3552950914e23f624848d0e7d1888054e5c4688256f68ab0a1545a3f34c89d0e",
+    "Arxiv220103724Preparation3Qubit/Frequency.lean": "8fc6dec19b1485ef47a557b9c41a4a1b91f7475b331e0621159904a71359f7b2",
+    "Arxiv220103724Preparation3Qubit/Gates.lean": "4babc98f3a89882f67311d6c68a41675e3a19487f9ee33ddbd030004d46a3fe3",
+    "Arxiv220103724Preparation3Qubit/Index.lean": "1c57d97ed1c3fbc1dc1b0506b2463d3c347683b424851d19c80bfa3b74430712",
+    "Arxiv220103724Preparation3Qubit/Jump.lean": "f8dfd02866ffce866b2e58228d73ec2db62bcdb8212bc3eac5894022b804bad6",
+    "Arxiv220103724Preparation3Qubit/Local.lean": "d6286f6509532eeb900119f36758bee3e5bf9294f181cd7cee79996f16573d99",
+    "Arxiv220103724Preparation3Qubit/Main.lean": "b03996cc7996c521ad931e67f899c6bf3e560f031a46af9bc79742ccb3f8bf3e",
+    "Arxiv220103724Preparation3Qubit/Matching.lean": "4066f4387ba8c72eade683e4e2db820afa47beed49ca33db936e61666495fca3",
+    "Arxiv220103724Preparation3Qubit/OpenMap.lean": "240df6f06a955b9d1b3f48fe1e1076efafa69d3d3a35b6ff19c867de4d337851",
+    "Arxiv220103724Preparation3Qubit/Orientation.lean": "b46af57004bf6b1456ad1355485694c1adda0bcf66733d3928c7207bac9c8bf0",
+    "Arxiv220103724Preparation3Qubit/Param.lean": "c3c946c3d54634fae31281f5c899ee934483e5b4c99f5124fa325c5b94e64d10",
+    "Arxiv220103724Preparation3Qubit/Patterns.lean": "e9030e3bef36d66fd086f2ca148045b62fa8872d7657cef8984d4a671f0726f2",
+    "Arxiv220103724Preparation3Qubit/Phase.lean": "e4f014ae20be40ceb23e90fa7e60926c5b0b8df6ffe102100cf27c1acfa02020",
+    "Arxiv220103724Preparation3Qubit/Preparation.lean": "460b1b3f1167f1ba85f368cd0ec523f2996950607c0e93b5f971052a15b543a7",
+    "Arxiv220103724Preparation3Qubit/Products.lean": "53bfc6223d2a5a3bd5d30d13307d3d0bb9f812163256dd11a8a5e7dd1ba8624a",
+    "Arxiv220103724Preparation3Qubit/Projection.lean": "767a132626fb33c816fae9f9d46394bd79e6248546c7ab8e0c916ade60d7cc2a",
+    "Arxiv220103724Preparation3Qubit/Query.lean": "d44bb0dcb9103aa9078dc502e221a80294dedbee37d9cfaeff66ebb03ea5b3aa",
+    "Arxiv220103724Preparation3Qubit/RankOne.lean": "621a6f30b1c4af136f885f54dc81aa557eb89dae1a96ac86f7082a534e71d95a",
+    "Arxiv220103724Preparation3Qubit/Region.lean": "547cd7af75d878ebbfe28bda84a883af84ac24a66e8c4bbfecff24e7741f0db3",
+    "Arxiv220103724Preparation3Qubit/Roots.lean": "fa792075d36d97f703d7a3f045977fdc724e349f65166b2dca5d67384e88f942",
+    "Arxiv220103724Preparation3Qubit/Sanity.lean": "6dc83880a48399cf5f82c78fca8bb6c2edbe9a411c36c99cc9b08a6d2f1f9098",
+    "Arxiv220103724Preparation3Qubit/Scalar.lean": "68d570d8340a9e044cc8cb1bc6633dff1e4b7743f0d1759c909ef9ffad7a0d1a",
+    "Arxiv220103724Preparation3Qubit/Sharp.lean": "63680399fdf725f56d7b5a8cc263185a793b80fb7f52aa19f28420ec69b43310",
+    "Arxiv220103724Preparation3Qubit/Short.lean": "68f7c48f7c0900c750dd2ef66890b61de431f62ccdcdd48ee98b3a7b24d2b9e2",
+    "Arxiv220103724Preparation3Qubit/Skew.lean": "36ef9792c9b03c76fb9ef07f9b29816617ec397d9063314dcae65acf8a38cd38",
+    "Arxiv220103724Preparation3Qubit/Slices.lean": "e2e3e0dab114ba9c9be3368ceb1685c5eda56e46c36ba1c41051cea4de61456d",
+    "Arxiv220103724Preparation3Qubit/Spectrum.lean": "22d8c36a206c3402fb9bc10ead6e36d6a408b020c4f7f547bdb17cef2f8d19b2",
+    "Arxiv220103724Preparation3Qubit/Spinors.lean": "a08e0a8d5f73f0f4eb4c501c81fd4b224bf37028f110dd62e572aedf5a267dc3",
+    "Arxiv220103724Preparation3Qubit/Stabilizer.lean": "b88c21b8ab020da3177c8400816f4f34df635161be4ef15d7841d013170914b8",
+    "Arxiv220103724Preparation3Qubit/TwoRegion.lean": "a354acb7e600005a450322df660e5706ec810be6a77593cc15db7a524179c89a",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "ccbe32bd6565e60fe531d072154ba3e56bca57b52af1dde97c4ca5dcb97f202b"
+  },
+  "per_file_code_signatures": {
+    "Arxiv220103724Preparation3Qubit.lean": {
+      "code_sha256": "9d317b9390050e1d70388cc896addc25b4cd27efbfecd6da0cb9a7d6e48bf7ca",
+      "code_lines": 3,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Affine.lean": {
+      "code_sha256": "1acb6894fa9753ca29f6a39adf2160ab40449f7be93c69c5117ef7f141d54b37",
+      "code_lines": 75,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Central.lean": {
+      "code_sha256": "8f9ca764f5ce594e8b381f57f8dd2f1759beaf8e8cb75e6b2883fdc225ff0697",
+      "code_lines": 83,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/CircuitSigns.lean": {
+      "code_sha256": "3a072b416d1373a5665cc3aaed7e6f2fad64c87056fade240d8d8547f922eeaf",
+      "code_lines": 79,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Definitions.lean": {
+      "code_sha256": "8f27ce945832c2944ff69b8e8e0f1e2a71ca25b746055158fc415ecfefff9fda",
+      "code_lines": 117,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          102,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          111,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Differential.lean": {
+      "code_sha256": "419461b924f79f2360e10e120524bcfd0ae3e90da755e8631c896d82519d046a",
+      "code_lines": 96,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/DoubleCoset.lean": {
+      "code_sha256": "f663d040768ec40c986c31dc36e502e11a2295162e958f77086e8a7778bbf083",
+      "code_lines": 75,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Eliminate.lean": {
+      "code_sha256": "564e0e612965addf8f18307aa44bd13f1757ff8b8000647c278fa43679104aca",
+      "code_lines": 84,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Expectations.lean": {
+      "code_sha256": "a3ad9359288b3695413e0ae402fdc7736408d3757db708cf311b3534c5177317",
+      "code_lines": 112,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Four.lean": {
+      "code_sha256": "1c945817f9af79b5ccf0126d517c8e4e1148295ee1264dd902a39c94ea41a71c",
+      "code_lines": 86,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/FrameTest.lean": {
+      "code_sha256": "45ccbfabfbd3ef892bf12f90dd386e310f64296b9d473d640cbb3d64a3392b40",
+      "code_lines": 93,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Frequency.lean": {
+      "code_sha256": "29a9119215009e4152bf78c7cd7b20e44513cb47a27ef3ca741c7cbb9cbcba93",
+      "code_lines": 42,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Gates.lean": {
+      "code_sha256": "a53f0698eebb61a504f9cc8749cc4bb77e23c6e4a3536f51f8636e8bd9ac592a",
+      "code_lines": 137,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ],
+        [
+          102,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Index.lean": {
+      "code_sha256": "d818adc075a67cf6f7d156c723b994554d3b64d1dce8a43bb920f32dc35647f0",
+      "code_lines": 145,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Jump.lean": {
+      "code_sha256": "5f288bbb3483f34faff1b291706a2ad59281ee3053204af48f4d7fd601debfaa",
+      "code_lines": 139,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Local.lean": {
+      "code_sha256": "ddea9d22bea8a325dac110165fd884594a5590a52667431c585fb68a777061d0",
+      "code_lines": 64,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Main.lean": {
+      "code_sha256": "c07437a579895897784c34c0ec1095e865258573e21ad24be27849b39893e03e",
+      "code_lines": 5,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Matching.lean": {
+      "code_sha256": "8deed8a88bc29b59d0f5d455db5470a4a24d99b2607271f46f1936860210fe4d",
+      "code_lines": 100,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/OpenMap.lean": {
+      "code_sha256": "c5ee56ce252055d3fee0650cf53a0a4ec5b6bd64b7e8068d2a5873ba7dabed03",
+      "code_lines": 54,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Orientation.lean": {
+      "code_sha256": "7423e824f99485ac2658b9f3425b176ff703c3f7e26ddba180a786527d12ae32",
+      "code_lines": 91,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Param.lean": {
+      "code_sha256": "4e0fe485b5c9ac94564591aed229a64ba3eb7e4cc367fd84016cc73a2317a3e1",
+      "code_lines": 114,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Patterns.lean": {
+      "code_sha256": "a08e91939c2f2fedb0248e323a15822632dff035e3e21db59a62b6498fbac7e5",
+      "code_lines": 90,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Phase.lean": {
+      "code_sha256": "538528d9060e36a641a1462755c263792672d8003b4bbef93bce628d5004ebed",
+      "code_lines": 62,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Preparation.lean": {
+      "code_sha256": "d24410e720cfb391bd0066c6577fc3c23e8c911d174f92cb74d94c1e647d2900",
+      "code_lines": 73,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Products.lean": {
+      "code_sha256": "4405419f6caaf5cfae92f6a26af75fc8167186238df737c29c121379a2fe7779",
+      "code_lines": 127,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Projection.lean": {
+      "code_sha256": "50df238e1a34a7cd08ba953c4acbf5f7c53d0377afe9ed350406c9a53a4d8bcc",
+      "code_lines": 143,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Query.lean": {
+      "code_sha256": "d4b31870db1169fa75b8de2f33d124827cccff9287ee011beb5253595ef18873",
+      "code_lines": 64,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/RankOne.lean": {
+      "code_sha256": "ff38f12a7f6e4827691d273dd0557ada45bfc4f9956e3a665f471673f4b91bd5",
+      "code_lines": 90,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Region.lean": {
+      "code_sha256": "6a225593003444eff860e7d763f3c27408858f4fe79172fdb0e12db6726624a6",
+      "code_lines": 78,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Roots.lean": {
+      "code_sha256": "5d87ac1b5f17f0922af869b8b8f42dcecdb1924913b67691fe87cb38397db5b1",
+      "code_lines": 143,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          102,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Sanity.lean": {
+      "code_sha256": "4249961f08961e0a3a4f176216f7353c49c395164863e0dbf6e3125e7ab69169",
+      "code_lines": 317,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          26,
+          false,
+          "mod_doc"
+        ],
+        [
+          58,
+          false,
+          "mod_doc"
+        ],
+        [
+          140,
+          false,
+          "mod_doc"
+        ],
+        [
+          193,
+          false,
+          "mod_doc"
+        ],
+        [
+          230,
+          false,
+          "decl_doc"
+        ],
+        [
+          258,
+          false,
+          "decl_doc"
+        ],
+        [
+          270,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Scalar.lean": {
+      "code_sha256": "a09b6e8f2269dcb04c1be5ab337f23ad84ec821874fd1e1a643bcf95ea9e1b88",
+      "code_lines": 77,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Sharp.lean": {
+      "code_sha256": "0851597d878061584c6e255882e6fbcea75886c18317ebf424e8b669a78e3253",
+      "code_lines": 103,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Short.lean": {
+      "code_sha256": "68deb7711a0479ff20ee5fafa935fc1b7eafa2d33b20d0b771b27209f86b5fb0",
+      "code_lines": 89,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Skew.lean": {
+      "code_sha256": "ad7a28832cbeeb62d062fb907570b06f8f8304f385562ce4e024c30bf42eb142",
+      "code_lines": 84,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Slices.lean": {
+      "code_sha256": "b3896cbd7b43f99c43cd024935833182cb77ac9976d655c99e94a9b93723a083",
+      "code_lines": 107,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Spectrum.lean": {
+      "code_sha256": "21b1791d5962c1442a4dde131caaa4eeed4577f67a26d0769d8f356623247b86",
+      "code_lines": 121,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          106,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Spinors.lean": {
+      "code_sha256": "b1f315dc255511a758d091889348916f1bdc0214ee7a5413eb8d36a514344b40",
+      "code_lines": 120,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Stabilizer.lean": {
+      "code_sha256": "e886ebe2d75d7e8064e2ac7d57098f8a4d4891b9014895d2dc8306e66e4ad688",
+      "code_lines": 91,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/TwoRegion.lean": {
+      "code_sha256": "500e8b4dade0a8fd93f5296efbfd6c24f623366382a7497582ba9fac5f0db30b",
+      "code_lines": 107,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220103724Preparation3Qubit/Verify.lean": {
+      "code_sha256": "8ca9ef9ead5c4716f8e4beb8634d7bd7f9941772f2a17d721e14a7292244aa48",
+      "code_lines": 450,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "ccbe32bd6565e60fe531d072154ba3e56bca57b52af1dde97c4ca5dcb97f202b",
+    "lakefile.toml": "93295594173ff688fcc14e5340248387f3fe0b7d5420ca50c3d5ef196e22025e"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "Arxiv220103724Preparation3Qubit.Sanity.tensor_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.sample_y_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.frame_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.edge_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.mat2_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.spin_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.cost_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.yy_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.trace_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.ordered_conversion_tie",
+      "Arxiv220103724Preparation3Qubit.Sanity.sample_norm",
+      "Arxiv220103724Preparation3Qubit.Sanity.first_success_nonvacuous",
+      "Arxiv220103724Preparation3Qubit.Sanity.cz_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.ordered_conversion_nonvacuous",
+      "Arxiv220103724Preparation3Qubit.Sanity.one_criterion_nonvacuous",
+      "Arxiv220103724Preparation3Qubit.Sanity.radius_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.yy_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.line_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.w_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.line_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.sample_x_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.axis_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.marginal_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.branches_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.cz_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.converts_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.distance_three_region_nonvacuous",
+      "Arxiv220103724Preparation3Qubit.Sanity.samples_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.scalar_reduction_nonvacuous",
+      "Arxiv220103724Preparation3Qubit.Sanity.one_criterion_interior",
+      "Arxiv220103724Preparation3Qubit.Sanity.distinct_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.bits_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.vec_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.ket_algebraic",
+      "Arxiv220103724Preparation3Qubit.Sanity.bit_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.zero_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.j_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.mat4_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.ket_norm",
+      "Arxiv220103724Preparation3Qubit.Sanity.ket_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.scalar_reduction_mismatch",
+      "Arxiv220103724Preparation3Qubit.Sanity.frame_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.layer_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.w_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.bits_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.bit_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.edges_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.oriented_one",
+      "Arxiv220103724Preparation3Qubit.Sanity.slices_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.joint_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.separation_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.joint_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.admissible_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.zero_criterion_nonvacuous",
+      "Arxiv220103724Preparation3Qubit.Sanity.traces_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.distinct_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.coord_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.product_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.admissible_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.poly_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.triple_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.w_radius",
+      "Arxiv220103724Preparation3Qubit.Sanity.affine_traces_nonvacuous",
+      "Arxiv220103724Preparation3Qubit.Sanity.onBit_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.coord_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.tensor_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.ket_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.onBit_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.layer_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.trace_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.zero_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.triple_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.spectral_criteria_nonvacuous",
+      "Arxiv220103724Preparation3Qubit.Sanity.transfer_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.two_criteria_nonvacuous",
+      "Arxiv220103724Preparation3Qubit.Sanity.passes_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.rot_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.limit_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.poly_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.spectralMatrix_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.w_norm",
+      "Arxiv220103724Preparation3Qubit.Sanity.transfer_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.product_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.converts_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.slices_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.passes_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.j_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.distance_two_region_nonvacuous",
+      "Arxiv220103724Preparation3Qubit.Sanity.mat2_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.traces_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.accepts_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.sample_target_norm",
+      "Arxiv220103724Preparation3Qubit.Sanity.vec_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.spectralMatrix_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.specialize_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.real_line_conversion_short_word",
+      "Arxiv220103724Preparation3Qubit.Sanity.accepts_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.unit_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.spin_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.oriented_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.one_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.sample_x_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.one_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.unit_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.edges_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.mat4_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.cost_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.separation_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.rot_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.axis_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.radius_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.marginal_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.specialize_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.sample_y_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.finite_root_test_nonvacuous",
+      "Arxiv220103724Preparation3Qubit.Sanity.edge_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.samples_no",
+      "Arxiv220103724Preparation3Qubit.Sanity.branches_yes",
+      "Arxiv220103724Preparation3Qubit.Sanity.limit_yes"
+    ],
+    "nonvacuous_witnesses": 9,
+    "positive_tests": 49,
+    "negative_tests": 38,
+    "errors": []
+  },
+  "declarations_verified": 448,
+  "axioms_stdout_sha256": "df861e763626aee06a2300ed7d70c771769fa4b87a8218f6df64ec7b284452bf",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -3123,1766 +4885,5 @@
         "Arxiv220103724Preparation3Qubit.Sanity.zero_no"
       ]
     }
-  },
-  "target": "Arxiv220103724Preparation3Qubit",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "Arxiv220103724Preparation3Qubit/Sanity.lean",
-  "source_files": 41,
-  "sources_sha256": "c02b8f4e52a3bdfb5a74510138d95a2786913de2f31e54d77a14b97bcfe1597d",
-  "per_file_sha256": {
-    "Arxiv220103724Preparation3Qubit.lean": "1956205e8a1344f3245ab886ce51ee6ed274f1487bb9f015f5eb4ac503231f75",
-    "Arxiv220103724Preparation3Qubit/Affine.lean": "dc507c15ee5a2e0b05f79af5f6fe357e0ac7a7acb60aacac29acb66d3208a5aa",
-    "Arxiv220103724Preparation3Qubit/Central.lean": "f6c1bb5e54829ba2d78ff0a9ae4fa43e87b1238ecd97e39c030ea1eb9c4bbb77",
-    "Arxiv220103724Preparation3Qubit/CircuitSigns.lean": "11cdb8f2afe1f7f87521f8b3b9e99505a2e3cd774cea43e51c54087bb53bef13",
-    "Arxiv220103724Preparation3Qubit/Definitions.lean": "cce2f0e635fe77f7b2b846d7e48957cc60752d5225a06355ab4d6cc7a4a6c89f",
-    "Arxiv220103724Preparation3Qubit/Differential.lean": "33262928e524dc6d88e8b22fe5dcc0d575ea1f6ef9a2ef8f068de23517e8a082",
-    "Arxiv220103724Preparation3Qubit/DoubleCoset.lean": "12c3386d2d9f3f40177a03dfb98bf4cfa954a35b2976f7ce40dc97dc7f46fb04",
-    "Arxiv220103724Preparation3Qubit/Eliminate.lean": "29fc6ef1e6f820400b2e03d27baa935b20da8fc27e7d4c65852ae5bf41c50472",
-    "Arxiv220103724Preparation3Qubit/Expectations.lean": "a68fc0264a702b6b66d8d215be80ae8147ce8a1c1ed544e9f82f28b53ff8d1ff",
-    "Arxiv220103724Preparation3Qubit/Four.lean": "0d66db644558a074caa7af925ed0d7cfa1946f3d76648060ecd83e65a8a7196c",
-    "Arxiv220103724Preparation3Qubit/FrameTest.lean": "3552950914e23f624848d0e7d1888054e5c4688256f68ab0a1545a3f34c89d0e",
-    "Arxiv220103724Preparation3Qubit/Frequency.lean": "8fc6dec19b1485ef47a557b9c41a4a1b91f7475b331e0621159904a71359f7b2",
-    "Arxiv220103724Preparation3Qubit/Gates.lean": "4babc98f3a89882f67311d6c68a41675e3a19487f9ee33ddbd030004d46a3fe3",
-    "Arxiv220103724Preparation3Qubit/Index.lean": "1c57d97ed1c3fbc1dc1b0506b2463d3c347683b424851d19c80bfa3b74430712",
-    "Arxiv220103724Preparation3Qubit/Jump.lean": "f8dfd02866ffce866b2e58228d73ec2db62bcdb8212bc3eac5894022b804bad6",
-    "Arxiv220103724Preparation3Qubit/Local.lean": "d6286f6509532eeb900119f36758bee3e5bf9294f181cd7cee79996f16573d99",
-    "Arxiv220103724Preparation3Qubit/Main.lean": "b03996cc7996c521ad931e67f899c6bf3e560f031a46af9bc79742ccb3f8bf3e",
-    "Arxiv220103724Preparation3Qubit/Matching.lean": "4066f4387ba8c72eade683e4e2db820afa47beed49ca33db936e61666495fca3",
-    "Arxiv220103724Preparation3Qubit/OpenMap.lean": "240df6f06a955b9d1b3f48fe1e1076efafa69d3d3a35b6ff19c867de4d337851",
-    "Arxiv220103724Preparation3Qubit/Orientation.lean": "b46af57004bf6b1456ad1355485694c1adda0bcf66733d3928c7207bac9c8bf0",
-    "Arxiv220103724Preparation3Qubit/Param.lean": "c3c946c3d54634fae31281f5c899ee934483e5b4c99f5124fa325c5b94e64d10",
-    "Arxiv220103724Preparation3Qubit/Patterns.lean": "e9030e3bef36d66fd086f2ca148045b62fa8872d7657cef8984d4a671f0726f2",
-    "Arxiv220103724Preparation3Qubit/Phase.lean": "e4f014ae20be40ceb23e90fa7e60926c5b0b8df6ffe102100cf27c1acfa02020",
-    "Arxiv220103724Preparation3Qubit/Preparation.lean": "460b1b3f1167f1ba85f368cd0ec523f2996950607c0e93b5f971052a15b543a7",
-    "Arxiv220103724Preparation3Qubit/Products.lean": "53bfc6223d2a5a3bd5d30d13307d3d0bb9f812163256dd11a8a5e7dd1ba8624a",
-    "Arxiv220103724Preparation3Qubit/Projection.lean": "767a132626fb33c816fae9f9d46394bd79e6248546c7ab8e0c916ade60d7cc2a",
-    "Arxiv220103724Preparation3Qubit/Query.lean": "d44bb0dcb9103aa9078dc502e221a80294dedbee37d9cfaeff66ebb03ea5b3aa",
-    "Arxiv220103724Preparation3Qubit/RankOne.lean": "621a6f30b1c4af136f885f54dc81aa557eb89dae1a96ac86f7082a534e71d95a",
-    "Arxiv220103724Preparation3Qubit/Region.lean": "547cd7af75d878ebbfe28bda84a883af84ac24a66e8c4bbfecff24e7741f0db3",
-    "Arxiv220103724Preparation3Qubit/Roots.lean": "fa792075d36d97f703d7a3f045977fdc724e349f65166b2dca5d67384e88f942",
-    "Arxiv220103724Preparation3Qubit/Sanity.lean": "6dc83880a48399cf5f82c78fca8bb6c2edbe9a411c36c99cc9b08a6d2f1f9098",
-    "Arxiv220103724Preparation3Qubit/Scalar.lean": "68d570d8340a9e044cc8cb1bc6633dff1e4b7743f0d1759c909ef9ffad7a0d1a",
-    "Arxiv220103724Preparation3Qubit/Sharp.lean": "63680399fdf725f56d7b5a8cc263185a793b80fb7f52aa19f28420ec69b43310",
-    "Arxiv220103724Preparation3Qubit/Short.lean": "68f7c48f7c0900c750dd2ef66890b61de431f62ccdcdd48ee98b3a7b24d2b9e2",
-    "Arxiv220103724Preparation3Qubit/Skew.lean": "36ef9792c9b03c76fb9ef07f9b29816617ec397d9063314dcae65acf8a38cd38",
-    "Arxiv220103724Preparation3Qubit/Slices.lean": "e2e3e0dab114ba9c9be3368ceb1685c5eda56e46c36ba1c41051cea4de61456d",
-    "Arxiv220103724Preparation3Qubit/Spectrum.lean": "22d8c36a206c3402fb9bc10ead6e36d6a408b020c4f7f547bdb17cef2f8d19b2",
-    "Arxiv220103724Preparation3Qubit/Spinors.lean": "a08e0a8d5f73f0f4eb4c501c81fd4b224bf37028f110dd62e572aedf5a267dc3",
-    "Arxiv220103724Preparation3Qubit/Stabilizer.lean": "b88c21b8ab020da3177c8400816f4f34df635161be4ef15d7841d013170914b8",
-    "Arxiv220103724Preparation3Qubit/TwoRegion.lean": "a354acb7e600005a450322df660e5706ec810be6a77593cc15db7a524179c89a",
-    "Arxiv220103724Preparation3Qubit/Verify.lean": "2029885e8e800a965a294298ff74b4b7635b67e14843526c55815de6bae1381c"
-  },
-  "inputs_sha256": {
-    "Arxiv220103724Preparation3Qubit/Verify.lean": "2029885e8e800a965a294298ff74b4b7635b67e14843526c55815de6bae1381c",
-    "Arxiv220103724Preparation3Qubit.lean": "1956205e8a1344f3245ab886ce51ee6ed274f1487bb9f015f5eb4ac503231f75",
-    "Arxiv220103724Preparation3Qubit/Affine.lean": "dc507c15ee5a2e0b05f79af5f6fe357e0ac7a7acb60aacac29acb66d3208a5aa",
-    "Arxiv220103724Preparation3Qubit/Central.lean": "f6c1bb5e54829ba2d78ff0a9ae4fa43e87b1238ecd97e39c030ea1eb9c4bbb77",
-    "Arxiv220103724Preparation3Qubit/CircuitSigns.lean": "11cdb8f2afe1f7f87521f8b3b9e99505a2e3cd774cea43e51c54087bb53bef13",
-    "Arxiv220103724Preparation3Qubit/Definitions.lean": "cce2f0e635fe77f7b2b846d7e48957cc60752d5225a06355ab4d6cc7a4a6c89f",
-    "Arxiv220103724Preparation3Qubit/Differential.lean": "33262928e524dc6d88e8b22fe5dcc0d575ea1f6ef9a2ef8f068de23517e8a082",
-    "Arxiv220103724Preparation3Qubit/DoubleCoset.lean": "12c3386d2d9f3f40177a03dfb98bf4cfa954a35b2976f7ce40dc97dc7f46fb04",
-    "Arxiv220103724Preparation3Qubit/Eliminate.lean": "29fc6ef1e6f820400b2e03d27baa935b20da8fc27e7d4c65852ae5bf41c50472",
-    "Arxiv220103724Preparation3Qubit/Expectations.lean": "a68fc0264a702b6b66d8d215be80ae8147ce8a1c1ed544e9f82f28b53ff8d1ff",
-    "Arxiv220103724Preparation3Qubit/Four.lean": "0d66db644558a074caa7af925ed0d7cfa1946f3d76648060ecd83e65a8a7196c",
-    "Arxiv220103724Preparation3Qubit/FrameTest.lean": "3552950914e23f624848d0e7d1888054e5c4688256f68ab0a1545a3f34c89d0e",
-    "Arxiv220103724Preparation3Qubit/Frequency.lean": "8fc6dec19b1485ef47a557b9c41a4a1b91f7475b331e0621159904a71359f7b2",
-    "Arxiv220103724Preparation3Qubit/Gates.lean": "4babc98f3a89882f67311d6c68a41675e3a19487f9ee33ddbd030004d46a3fe3",
-    "Arxiv220103724Preparation3Qubit/Index.lean": "1c57d97ed1c3fbc1dc1b0506b2463d3c347683b424851d19c80bfa3b74430712",
-    "Arxiv220103724Preparation3Qubit/Jump.lean": "f8dfd02866ffce866b2e58228d73ec2db62bcdb8212bc3eac5894022b804bad6",
-    "Arxiv220103724Preparation3Qubit/Local.lean": "d6286f6509532eeb900119f36758bee3e5bf9294f181cd7cee79996f16573d99",
-    "Arxiv220103724Preparation3Qubit/Main.lean": "b03996cc7996c521ad931e67f899c6bf3e560f031a46af9bc79742ccb3f8bf3e",
-    "Arxiv220103724Preparation3Qubit/Matching.lean": "4066f4387ba8c72eade683e4e2db820afa47beed49ca33db936e61666495fca3",
-    "Arxiv220103724Preparation3Qubit/OpenMap.lean": "240df6f06a955b9d1b3f48fe1e1076efafa69d3d3a35b6ff19c867de4d337851",
-    "Arxiv220103724Preparation3Qubit/Orientation.lean": "b46af57004bf6b1456ad1355485694c1adda0bcf66733d3928c7207bac9c8bf0",
-    "Arxiv220103724Preparation3Qubit/Param.lean": "c3c946c3d54634fae31281f5c899ee934483e5b4c99f5124fa325c5b94e64d10",
-    "Arxiv220103724Preparation3Qubit/Patterns.lean": "e9030e3bef36d66fd086f2ca148045b62fa8872d7657cef8984d4a671f0726f2",
-    "Arxiv220103724Preparation3Qubit/Phase.lean": "e4f014ae20be40ceb23e90fa7e60926c5b0b8df6ffe102100cf27c1acfa02020",
-    "Arxiv220103724Preparation3Qubit/Preparation.lean": "460b1b3f1167f1ba85f368cd0ec523f2996950607c0e93b5f971052a15b543a7",
-    "Arxiv220103724Preparation3Qubit/Products.lean": "53bfc6223d2a5a3bd5d30d13307d3d0bb9f812163256dd11a8a5e7dd1ba8624a",
-    "Arxiv220103724Preparation3Qubit/Projection.lean": "767a132626fb33c816fae9f9d46394bd79e6248546c7ab8e0c916ade60d7cc2a",
-    "Arxiv220103724Preparation3Qubit/Query.lean": "d44bb0dcb9103aa9078dc502e221a80294dedbee37d9cfaeff66ebb03ea5b3aa",
-    "Arxiv220103724Preparation3Qubit/RankOne.lean": "621a6f30b1c4af136f885f54dc81aa557eb89dae1a96ac86f7082a534e71d95a",
-    "Arxiv220103724Preparation3Qubit/Region.lean": "547cd7af75d878ebbfe28bda84a883af84ac24a66e8c4bbfecff24e7741f0db3",
-    "Arxiv220103724Preparation3Qubit/Roots.lean": "fa792075d36d97f703d7a3f045977fdc724e349f65166b2dca5d67384e88f942",
-    "Arxiv220103724Preparation3Qubit/Sanity.lean": "6dc83880a48399cf5f82c78fca8bb6c2edbe9a411c36c99cc9b08a6d2f1f9098",
-    "Arxiv220103724Preparation3Qubit/Scalar.lean": "68d570d8340a9e044cc8cb1bc6633dff1e4b7743f0d1759c909ef9ffad7a0d1a",
-    "Arxiv220103724Preparation3Qubit/Sharp.lean": "63680399fdf725f56d7b5a8cc263185a793b80fb7f52aa19f28420ec69b43310",
-    "Arxiv220103724Preparation3Qubit/Short.lean": "68f7c48f7c0900c750dd2ef66890b61de431f62ccdcdd48ee98b3a7b24d2b9e2",
-    "Arxiv220103724Preparation3Qubit/Skew.lean": "36ef9792c9b03c76fb9ef07f9b29816617ec397d9063314dcae65acf8a38cd38",
-    "Arxiv220103724Preparation3Qubit/Slices.lean": "e2e3e0dab114ba9c9be3368ceb1685c5eda56e46c36ba1c41051cea4de61456d",
-    "Arxiv220103724Preparation3Qubit/Spectrum.lean": "22d8c36a206c3402fb9bc10ead6e36d6a408b020c4f7f547bdb17cef2f8d19b2",
-    "Arxiv220103724Preparation3Qubit/Spinors.lean": "a08e0a8d5f73f0f4eb4c501c81fd4b224bf37028f110dd62e572aedf5a267dc3",
-    "Arxiv220103724Preparation3Qubit/Stabilizer.lean": "b88c21b8ab020da3177c8400816f4f34df635161be4ef15d7841d013170914b8",
-    "Arxiv220103724Preparation3Qubit/TwoRegion.lean": "a354acb7e600005a450322df660e5706ec810be6a77593cc15db7a524179c89a",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "ccbe32bd6565e60fe531d072154ba3e56bca57b52af1dde97c4ca5dcb97f202b"
-  },
-  "per_file_code_signatures": {
-    "Arxiv220103724Preparation3Qubit.lean": {
-      "code_sha256": "9d317b9390050e1d70388cc896addc25b4cd27efbfecd6da0cb9a7d6e48bf7ca",
-      "code_lines": 3,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Affine.lean": {
-      "code_sha256": "1acb6894fa9753ca29f6a39adf2160ab40449f7be93c69c5117ef7f141d54b37",
-      "code_lines": 75,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          60,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Central.lean": {
-      "code_sha256": "8f9ca764f5ce594e8b381f57f8dd2f1759beaf8e8cb75e6b2883fdc225ff0697",
-      "code_lines": 83,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/CircuitSigns.lean": {
-      "code_sha256": "3a072b416d1373a5665cc3aaed7e6f2fad64c87056fade240d8d8547f922eeaf",
-      "code_lines": 79,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Definitions.lean": {
-      "code_sha256": "8f27ce945832c2944ff69b8e8e0f1e2a71ca25b746055158fc415ecfefff9fda",
-      "code_lines": 117,
-      "doc_slots": [
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          17,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          23,
-          false,
-          "decl_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ],
-        [
-          25,
-          false,
-          "decl_doc"
-        ],
-        [
-          26,
-          false,
-          "decl_doc"
-        ],
-        [
-          29,
-          false,
-          "decl_doc"
-        ],
-        [
-          31,
-          false,
-          "decl_doc"
-        ],
-        [
-          34,
-          false,
-          "decl_doc"
-        ],
-        [
-          35,
-          false,
-          "decl_doc"
-        ],
-        [
-          37,
-          false,
-          "decl_doc"
-        ],
-        [
-          38,
-          false,
-          "decl_doc"
-        ],
-        [
-          40,
-          false,
-          "decl_doc"
-        ],
-        [
-          41,
-          false,
-          "decl_doc"
-        ],
-        [
-          44,
-          false,
-          "decl_doc"
-        ],
-        [
-          48,
-          false,
-          "decl_doc"
-        ],
-        [
-          50,
-          false,
-          "decl_doc"
-        ],
-        [
-          51,
-          false,
-          "decl_doc"
-        ],
-        [
-          52,
-          false,
-          "decl_doc"
-        ],
-        [
-          54,
-          false,
-          "decl_doc"
-        ],
-        [
-          56,
-          false,
-          "decl_doc"
-        ],
-        [
-          58,
-          false,
-          "decl_doc"
-        ],
-        [
-          61,
-          false,
-          "decl_doc"
-        ],
-        [
-          62,
-          false,
-          "decl_doc"
-        ],
-        [
-          65,
-          false,
-          "decl_doc"
-        ],
-        [
-          68,
-          false,
-          "decl_doc"
-        ],
-        [
-          70,
-          false,
-          "decl_doc"
-        ],
-        [
-          71,
-          false,
-          "decl_doc"
-        ],
-        [
-          74,
-          false,
-          "decl_doc"
-        ],
-        [
-          79,
-          false,
-          "decl_doc"
-        ],
-        [
-          84,
-          false,
-          "decl_doc"
-        ],
-        [
-          86,
-          false,
-          "decl_doc"
-        ],
-        [
-          90,
-          false,
-          "decl_doc"
-        ],
-        [
-          93,
-          false,
-          "decl_doc"
-        ],
-        [
-          94,
-          false,
-          "decl_doc"
-        ],
-        [
-          97,
-          false,
-          "decl_doc"
-        ],
-        [
-          100,
-          false,
-          "decl_doc"
-        ],
-        [
-          101,
-          false,
-          "decl_doc"
-        ],
-        [
-          102,
-          false,
-          "decl_doc"
-        ],
-        [
-          103,
-          false,
-          "decl_doc"
-        ],
-        [
-          107,
-          false,
-          "decl_doc"
-        ],
-        [
-          111,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Differential.lean": {
-      "code_sha256": "419461b924f79f2360e10e120524bcfd0ae3e90da755e8631c896d82519d046a",
-      "code_lines": 96,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          26,
-          false,
-          "decl_doc"
-        ],
-        [
-          39,
-          false,
-          "decl_doc"
-        ],
-        [
-          41,
-          false,
-          "decl_doc"
-        ],
-        [
-          61,
-          false,
-          "decl_doc"
-        ],
-        [
-          62,
-          false,
-          "decl_doc"
-        ],
-        [
-          63,
-          false,
-          "decl_doc"
-        ],
-        [
-          64,
-          false,
-          "decl_doc"
-        ],
-        [
-          65,
-          false,
-          "decl_doc"
-        ],
-        [
-          67,
-          false,
-          "decl_doc"
-        ],
-        [
-          68,
-          false,
-          "decl_doc"
-        ],
-        [
-          70,
-          false,
-          "decl_doc"
-        ],
-        [
-          71,
-          false,
-          "decl_doc"
-        ],
-        [
-          73,
-          false,
-          "decl_doc"
-        ],
-        [
-          74,
-          false,
-          "decl_doc"
-        ],
-        [
-          76,
-          false,
-          "decl_doc"
-        ],
-        [
-          77,
-          false,
-          "decl_doc"
-        ],
-        [
-          79,
-          false,
-          "decl_doc"
-        ],
-        [
-          80,
-          false,
-          "decl_doc"
-        ],
-        [
-          82,
-          false,
-          "decl_doc"
-        ],
-        [
-          83,
-          false,
-          "decl_doc"
-        ],
-        [
-          85,
-          false,
-          "decl_doc"
-        ],
-        [
-          86,
-          false,
-          "decl_doc"
-        ],
-        [
-          88,
-          false,
-          "decl_doc"
-        ],
-        [
-          89,
-          false,
-          "decl_doc"
-        ],
-        [
-          91,
-          false,
-          "decl_doc"
-        ],
-        [
-          92,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/DoubleCoset.lean": {
-      "code_sha256": "f663d040768ec40c986c31dc36e502e11a2295162e958f77086e8a7778bbf083",
-      "code_lines": 75,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          43,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Eliminate.lean": {
-      "code_sha256": "564e0e612965addf8f18307aa44bd13f1757ff8b8000647c278fa43679104aca",
-      "code_lines": 84,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          48,
-          false,
-          "decl_doc"
-        ],
-        [
-          68,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Expectations.lean": {
-      "code_sha256": "a3ad9359288b3695413e0ae402fdc7736408d3757db708cf311b3534c5177317",
-      "code_lines": 112,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Four.lean": {
-      "code_sha256": "1c945817f9af79b5ccf0126d517c8e4e1148295ee1264dd902a39c94ea41a71c",
-      "code_lines": 86,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          17,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          21,
-          false,
-          "decl_doc"
-        ],
-        [
-          69,
-          false,
-          "decl_doc"
-        ],
-        [
-          77,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/FrameTest.lean": {
-      "code_sha256": "45ccbfabfbd3ef892bf12f90dd386e310f64296b9d473d640cbb3d64a3392b40",
-      "code_lines": 93,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Frequency.lean": {
-      "code_sha256": "29a9119215009e4152bf78c7cd7b20e44513cb47a27ef3ca741c7cbb9cbcba93",
-      "code_lines": 42,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Gates.lean": {
-      "code_sha256": "a53f0698eebb61a504f9cc8749cc4bb77e23c6e4a3536f51f8636e8bd9ac592a",
-      "code_lines": 137,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          38,
-          false,
-          "decl_doc"
-        ],
-        [
-          93,
-          false,
-          "decl_doc"
-        ],
-        [
-          97,
-          false,
-          "decl_doc"
-        ],
-        [
-          102,
-          false,
-          "decl_doc"
-        ],
-        [
-          108,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Index.lean": {
-      "code_sha256": "d818adc075a67cf6f7d156c723b994554d3b64d1dce8a43bb920f32dc35647f0",
-      "code_lines": 145,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          80,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Jump.lean": {
-      "code_sha256": "5f288bbb3483f34faff1b291706a2ad59281ee3053204af48f4d7fd601debfaa",
-      "code_lines": 139,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          21,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          23,
-          false,
-          "decl_doc"
-        ],
-        [
-          70,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Local.lean": {
-      "code_sha256": "ddea9d22bea8a325dac110165fd884594a5590a52667431c585fb68a777061d0",
-      "code_lines": 64,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          52,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Main.lean": {
-      "code_sha256": "c07437a579895897784c34c0ec1095e865258573e21ad24be27849b39893e03e",
-      "code_lines": 5,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Matching.lean": {
-      "code_sha256": "8deed8a88bc29b59d0f5d455db5470a4a24d99b2607271f46f1936860210fe4d",
-      "code_lines": 100,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          48,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/OpenMap.lean": {
-      "code_sha256": "c5ee56ce252055d3fee0650cf53a0a4ec5b6bd64b7e8068d2a5873ba7dabed03",
-      "code_lines": 54,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          33,
-          false,
-          "decl_doc"
-        ],
-        [
-          34,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Orientation.lean": {
-      "code_sha256": "7423e824f99485ac2658b9f3425b176ff703c3f7e26ddba180a786527d12ae32",
-      "code_lines": 91,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          50,
-          false,
-          "decl_doc"
-        ],
-        [
-          53,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Param.lean": {
-      "code_sha256": "4e0fe485b5c9ac94564591aed229a64ba3eb7e4cc367fd84016cc73a2317a3e1",
-      "code_lines": 114,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          33,
-          false,
-          "decl_doc"
-        ],
-        [
-          34,
-          false,
-          "decl_doc"
-        ],
-        [
-          35,
-          false,
-          "decl_doc"
-        ],
-        [
-          36,
-          false,
-          "decl_doc"
-        ],
-        [
-          37,
-          false,
-          "decl_doc"
-        ],
-        [
-          72,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Patterns.lean": {
-      "code_sha256": "a08e91939c2f2fedb0248e323a15822632dff035e3e21db59a62b6498fbac7e5",
-      "code_lines": 90,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ],
-        [
-          43,
-          false,
-          "decl_doc"
-        ],
-        [
-          66,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Phase.lean": {
-      "code_sha256": "538528d9060e36a641a1462755c263792672d8003b4bbef93bce628d5004ebed",
-      "code_lines": 62,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          41,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Preparation.lean": {
-      "code_sha256": "d24410e720cfb391bd0066c6577fc3c23e8c911d174f92cb74d94c1e647d2900",
-      "code_lines": 73,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          56,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Products.lean": {
-      "code_sha256": "4405419f6caaf5cfae92f6a26af75fc8167186238df737c29c121379a2fe7779",
-      "code_lines": 127,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          51,
-          false,
-          "decl_doc"
-        ],
-        [
-          97,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Projection.lean": {
-      "code_sha256": "50df238e1a34a7cd08ba953c4acbf5f7c53d0377afe9ed350406c9a53a4d8bcc",
-      "code_lines": 143,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Query.lean": {
-      "code_sha256": "d4b31870db1169fa75b8de2f33d124827cccff9287ee011beb5253595ef18873",
-      "code_lines": 64,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/RankOne.lean": {
-      "code_sha256": "ff38f12a7f6e4827691d273dd0557ada45bfc4f9956e3a665f471673f4b91bd5",
-      "code_lines": 90,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Region.lean": {
-      "code_sha256": "6a225593003444eff860e7d763f3c27408858f4fe79172fdb0e12db6726624a6",
-      "code_lines": 78,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          30,
-          false,
-          "decl_doc"
-        ],
-        [
-          57,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Roots.lean": {
-      "code_sha256": "5d87ac1b5f17f0922af869b8b8f42dcecdb1924913b67691fe87cb38397db5b1",
-      "code_lines": 143,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          44,
-          false,
-          "decl_doc"
-        ],
-        [
-          102,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Sanity.lean": {
-      "code_sha256": "4249961f08961e0a3a4f176216f7353c49c395164863e0dbf6e3125e7ab69169",
-      "code_lines": 317,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          26,
-          false,
-          "mod_doc"
-        ],
-        [
-          58,
-          false,
-          "mod_doc"
-        ],
-        [
-          140,
-          false,
-          "mod_doc"
-        ],
-        [
-          193,
-          false,
-          "mod_doc"
-        ],
-        [
-          230,
-          false,
-          "decl_doc"
-        ],
-        [
-          258,
-          false,
-          "decl_doc"
-        ],
-        [
-          270,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Scalar.lean": {
-      "code_sha256": "a09b6e8f2269dcb04c1be5ab337f23ad84ec821874fd1e1a643bcf95ea9e1b88",
-      "code_lines": 77,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          61,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Sharp.lean": {
-      "code_sha256": "0851597d878061584c6e255882e6fbcea75886c18317ebf424e8b669a78e3253",
-      "code_lines": 103,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          25,
-          false,
-          "decl_doc"
-        ],
-        [
-          26,
-          false,
-          "decl_doc"
-        ],
-        [
-          52,
-          false,
-          "decl_doc"
-        ],
-        [
-          89,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Short.lean": {
-      "code_sha256": "68deb7711a0479ff20ee5fafa935fc1b7eafa2d33b20d0b771b27209f86b5fb0",
-      "code_lines": 89,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ],
-        [
-          68,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Skew.lean": {
-      "code_sha256": "ad7a28832cbeeb62d062fb907570b06f8f8304f385562ce4e024c30bf42eb142",
-      "code_lines": 84,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          40,
-          false,
-          "decl_doc"
-        ],
-        [
-          42,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Slices.lean": {
-      "code_sha256": "b3896cbd7b43f99c43cd024935833182cb77ac9976d655c99e94a9b93723a083",
-      "code_lines": 107,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          64,
-          false,
-          "decl_doc"
-        ],
-        [
-          65,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Spectrum.lean": {
-      "code_sha256": "21b1791d5962c1442a4dde131caaa4eeed4577f67a26d0769d8f356623247b86",
-      "code_lines": 121,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          17,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          21,
-          false,
-          "decl_doc"
-        ],
-        [
-          96,
-          false,
-          "decl_doc"
-        ],
-        [
-          106,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Spinors.lean": {
-      "code_sha256": "b1f315dc255511a758d091889348916f1bdc0214ee7a5413eb8d36a514344b40",
-      "code_lines": 120,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ],
-        [
-          43,
-          false,
-          "decl_doc"
-        ],
-        [
-          84,
-          false,
-          "decl_doc"
-        ],
-        [
-          94,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Stabilizer.lean": {
-      "code_sha256": "e886ebe2d75d7e8064e2ac7d57098f8a4d4891b9014895d2dc8306e66e4ad688",
-      "code_lines": 91,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/TwoRegion.lean": {
-      "code_sha256": "500e8b4dade0a8fd93f5296efbfd6c24f623366382a7497582ba9fac5f0db30b",
-      "code_lines": 107,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          49,
-          false,
-          "decl_doc"
-        ],
-        [
-          72,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220103724Preparation3Qubit/Verify.lean": {
-      "code_sha256": "8ca9ef9ead5c4716f8e4beb8634d7bd7f9941772f2a17d721e14a7292244aa48",
-      "code_lines": 450,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "ccbe32bd6565e60fe531d072154ba3e56bca57b52af1dde97c4ca5dcb97f202b",
-    "lakefile.toml": "93295594173ff688fcc14e5340248387f3fe0b7d5420ca50c3d5ef196e22025e"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "Arxiv220103724Preparation3Qubit.Sanity.tensor_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.sample_y_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.frame_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.edge_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.mat2_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.spin_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.cost_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.yy_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.trace_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.ordered_conversion_tie",
-      "Arxiv220103724Preparation3Qubit.Sanity.sample_norm",
-      "Arxiv220103724Preparation3Qubit.Sanity.first_success_nonvacuous",
-      "Arxiv220103724Preparation3Qubit.Sanity.cz_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.ordered_conversion_nonvacuous",
-      "Arxiv220103724Preparation3Qubit.Sanity.one_criterion_nonvacuous",
-      "Arxiv220103724Preparation3Qubit.Sanity.radius_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.yy_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.line_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.w_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.line_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.sample_x_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.axis_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.marginal_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.branches_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.cz_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.converts_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.distance_three_region_nonvacuous",
-      "Arxiv220103724Preparation3Qubit.Sanity.samples_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.scalar_reduction_nonvacuous",
-      "Arxiv220103724Preparation3Qubit.Sanity.one_criterion_interior",
-      "Arxiv220103724Preparation3Qubit.Sanity.distinct_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.bits_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.vec_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.ket_algebraic",
-      "Arxiv220103724Preparation3Qubit.Sanity.bit_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.zero_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.j_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.mat4_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.ket_norm",
-      "Arxiv220103724Preparation3Qubit.Sanity.ket_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.scalar_reduction_mismatch",
-      "Arxiv220103724Preparation3Qubit.Sanity.frame_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.layer_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.w_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.bits_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.bit_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.edges_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.oriented_one",
-      "Arxiv220103724Preparation3Qubit.Sanity.slices_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.joint_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.separation_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.joint_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.admissible_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.zero_criterion_nonvacuous",
-      "Arxiv220103724Preparation3Qubit.Sanity.traces_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.distinct_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.coord_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.product_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.admissible_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.poly_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.triple_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.w_radius",
-      "Arxiv220103724Preparation3Qubit.Sanity.affine_traces_nonvacuous",
-      "Arxiv220103724Preparation3Qubit.Sanity.onBit_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.coord_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.tensor_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.ket_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.onBit_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.layer_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.trace_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.zero_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.triple_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.spectral_criteria_nonvacuous",
-      "Arxiv220103724Preparation3Qubit.Sanity.transfer_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.two_criteria_nonvacuous",
-      "Arxiv220103724Preparation3Qubit.Sanity.passes_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.rot_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.limit_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.poly_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.spectralMatrix_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.w_norm",
-      "Arxiv220103724Preparation3Qubit.Sanity.transfer_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.product_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.converts_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.slices_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.passes_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.j_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.distance_two_region_nonvacuous",
-      "Arxiv220103724Preparation3Qubit.Sanity.mat2_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.traces_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.accepts_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.sample_target_norm",
-      "Arxiv220103724Preparation3Qubit.Sanity.vec_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.spectralMatrix_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.specialize_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.real_line_conversion_short_word",
-      "Arxiv220103724Preparation3Qubit.Sanity.accepts_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.unit_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.spin_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.oriented_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.one_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.sample_x_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.one_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.unit_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.edges_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.mat4_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.cost_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.separation_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.rot_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.axis_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.radius_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.marginal_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.specialize_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.sample_y_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.finite_root_test_nonvacuous",
-      "Arxiv220103724Preparation3Qubit.Sanity.edge_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.samples_no",
-      "Arxiv220103724Preparation3Qubit.Sanity.branches_yes",
-      "Arxiv220103724Preparation3Qubit.Sanity.limit_yes"
-    ],
-    "nonvacuous_witnesses": 9,
-    "positive_tests": 49,
-    "negative_tests": 38,
-    "errors": []
   }
 }

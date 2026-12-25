@@ -2,7 +2,7 @@
 version: v0.4
 project:
   name: Three controlled-Z gates are optimal for converting between real three-qubit states on a line
-  description: For each labeled line and each ordered pair of real three-qubit unit vectors, single-qubit rotations and at most three controlled-Z gates give exact equality including sign. The gate order may depend on the pair. Conversion from 000 to W requires three gates even with all pairs available. The formalization also gives exact tests for shorter words and classifies the 18 universal three-gate preparation words out of 27. Lean proves all 13 compared statements. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/three-gates-for-real-three-qubit-conversion
+  description: For each labeled line and each ordered pair of real three-qubit unit vectors, single-qubit rotations and at most three controlled-Z gates give exact equality including sign. The gate order may depend on the pair. Conversion from 000 to W requires three gates even with all pairs available. The formalization also gives exact tests for shorter words and classifies the 18 universal three-gate preparation words out of 27. That classification follows from results of an earlier note led by J.-P. Bruneton. Lean proves all 13 compared statements. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/three-gates-for-real-three-qubit-conversion
   authors:
     - Tyler B. Hughes
   license: Apache-2.0
@@ -43,7 +43,7 @@ sources:
     relationship: background
     author_endorsement: n/a
     note: Prior preparation result and the question about triangle orders.
-  - title: Optimal number of controlled-NOT gates to generate a three-qubit state
+  - title: How many CNOT gates does it take to generate a three-qubit state?
     authors:
       - Marko Žnidarič
       - Olivier Giraud
@@ -53,7 +53,7 @@ sources:
     location: https://arxiv.org/abs/0711.4021
     relationship: background
     author_endorsement: not-contacted
-    note: Complex states. Three gates prepare every state and four convert between any two. Journal version doi:10.1103/PhysRevA.77.032320.
+    note: Complex states. Three gates prepare every state and four convert between any two. Journal version, under the title Optimal number of controlled-NOT gates to generate a three-qubit state, doi:10.1103/PhysRevA.77.032320.
   - title: Quantum circuit for three-qubit random states
     id: arXiv:0903.4109
     type: paper
