@@ -5,4 +5,4 @@ Authors: Tyler B. Hughes
 -/
 module
 
-public import Arxiv220103724Preparation3Qubit
+public import ThreeGatesForRealThreeQubitConversion

@@ -4,7 +4,7 @@ All 13 compared theorems are proved. There are no remaining barriers, external h
 The proof library uses only `propext`, `Classical.choice` and `Quot.sound`.
 The placeholders in `Challenge.lean` belong to the separate specification.
 
-| Number | Compared theorem in `Arxiv220103724Preparation3Qubit` | Proof module | Status |
+| Number | Compared theorem in `ThreeGatesForRealThreeQubitConversion` | Proof module | Status |
 |---|---|---|---|
 | 1 | `real_line_conversion` | `Sharp` | Proved |
 | 2 | `ordered_conversion` | `Spectrum` | Proved |
@@ -20,7 +20,7 @@ The placeholders in `Challenge.lean` belong to the separate specification.
 | 12 | `first_success` | `Short` | Proved |
 | 13 | `preparation_words` | `Preparation` | Proved |
 
-`Arxiv220103724Preparation3Qubit/Verify.lean` prints the axioms of the library theorems in this table.
+`ThreeGatesForRealThreeQubitConversion/Verify.lean` prints the axioms of the library theorems in this table.
 The finite sign test is a mathematical existence and equivalence result. The package supplies no executable root isolator.
 
 ## Prior results

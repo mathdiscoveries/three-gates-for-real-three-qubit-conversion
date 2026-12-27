@@ -2,7 +2,7 @@
 
 > This package omits the external script described here.
 
-All thirteen claims have proofs in the namespace `Arxiv220103724Preparation3Qubit`.
+All thirteen claims have proofs in the namespace `ThreeGatesForRealThreeQubitConversion`.
 The module column gives file names within that directory. In the polynomial
 projection rows, helper names belong to the nested namespace `QE`.
 A row marked **replaced** describes the argument used in place of a step of

@@ -3,7 +3,7 @@
 > This package omits the external script described here.
 
 Claim: Three controlled-Z gates are optimal for converting between real three-qubit states on a line
-Pod: arxiv-2201-03724-preparation-of-3-qubit-states-disprove; role: novelty.
+Role: novelty.
 Written with the external script (the literature-search skill).
 
 ## Budget
@@ -17,8 +17,8 @@ Written with the external script (the literature-search skill).
 | 2026-12-24T14:25:34Z | datacite |  |  | Perdomo AND (conjecture OR qubit OR controlled-Z) | 32 | 10 | records/20261224T142534Z-datacite-perdomo-and-conjecture-or-qubit-or-contr.json |
 | 2026-12-24T14:25:42Z | datacite |  |  | Bruneton AND (qubit OR CZ) | 0 | 0 | records/20261224T142542Z-datacite-bruneton-and-qubit-or-cz.json |
 | 2026-12-24T14:25:50Z | oeis |  |  | three qubit Clifford states | 1 | 1 | records/20261224T142550Z-oeis-three-qubit-clifford-states.json |
-| 2026-12-24T14:25:52Z | scholar | arxiv-2201-03724-preparation-of-3-qubit-states-disprove | novelty | "three qubits" orthogonal group double cosets real state synthesis SO(2) controlled Z |  | 10 | records/20261224T142552Z-scholar-three-qubits-orthogonal-group-double-cos.json |
-| 2026-12-24T14:25:55Z | core | arxiv-2201-03724-preparation-of-3-qubit-states-disprove | novelty | three qubit orbit graph diameter local gates entanglement CNOT distance | 23512708 | 10 | records/20261224T142555Z-core-three-qubit-orbit-graph-diameter-local-g.json |
+| 2026-12-24T14:25:52Z | scholar |  | novelty | "three qubits" orthogonal group double cosets real state synthesis SO(2) controlled Z |  | 10 | records/20261224T142552Z-scholar-three-qubits-orthogonal-group-double-cos.json |
+| 2026-12-24T14:25:55Z | core |  | novelty | three qubit orbit graph diameter local gates entanglement CNOT distance | 23512708 | 10 | records/20261224T142555Z-core-three-qubit-orbit-graph-diameter-local-g.json |
 | 2026-12-24T14:26:13Z | datacite |  |  | (Perdomo OR Castaneda OR Vogeler) AND (three-qubit OR 2201.03724) | 4 | 4 | records/20261224T142613Z-datacite-perdomo-or-castaneda-or-vogeler-and-thre.json |
 | 2026-12-24T14:26:18Z | datacite |  |  | A401691 OR ("three-qubit" AND "controlled-Z" AND real) | 1 | 1 | records/20261224T142618Z-datacite-a401691-or-three-qubit-and-controlled-z.json |
 | 2026-12-24T14:26:22Z | arxiv |  |  | (au:Perdomo OR au:Castaneda OR au:Vogeler) AND (ti:qubit OR ti:qubits) | 6 | 6 | records/20261224T142622Z-arxiv-au-perdomo-or-au-castaneda-or-au-vogeler.json |

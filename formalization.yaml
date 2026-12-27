@@ -22,7 +22,7 @@ sources:
     location: "https://doi.org/10.5281/zenodo.25615015"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion paper. First presents the arbitrary-input conversion results on any labeled line (real_line_conversion, ordered_conversion, spectral_criteria, distance_three_region, distance_two_region, zero_criterion, one_criterion, affine_traces, two_criteria, scalar_reduction, finite_root_test, and first_success), while preparation_words adapts the fixed-source preparation results of Bruneton et al. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/three-gates-for-real-three-qubit-conversion."
+    note: "Companion paper. It presents the conversion results between arbitrary real states on every labeled line (the first half of real_line_conversion, ordered_conversion, spectral_criteria, one_criterion and two_criteria), the results on the unrestricted cost (distance_three_region, distance_two_region and first_success), the criterion for no gate (zero_criterion), the reduction of these tests to finite lists of polynomial sign conditions in at most one real scalar, decided at finitely many algebraic points for algebraic endpoints (scalar_reduction and finite_root_test), and the auxiliary result affine_traces on the traces of the one-gate test. The lower bound from 000 to W in the second half of real_line_conversion is prior work, from the note led by Bruneton, and preparation_words adapts the preparation results of that note. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/three-gates-for-real-three-qubit-conversion."
   - title: Preparation of 3-qubit states
     authors:
       - Perdomo
@@ -39,10 +39,10 @@ sources:
       - Jean-Philippe Bruneton and contributors
     id: https://openquantumproblems.com/research/real-three-qubit-states-three-cz.pdf
     type: paper
-    location: Theorems 4 and 5, Corollary 6, sections 7 and 9
+    location: Lemma 3, Theorems 4 and 5, Corollary 6, sections 7 and 9
     relationship: adapts
     author_endorsement: n/a
-    note: Prior fixed-source preparation result from 000, the 000-to-W lower bound, and the question about triangle orders; preparation_words adapts Theorems 4 and 5 and Corollary 6 to classify all 18 universal three-gate preparation words out of 27.
+    note: Prior fixed-source preparation result from 000, the 000-to-W lower bound, and the question about triangle orders; preparation_words adapts Lemma 3, Theorems 4 and 5 and Corollary 6 to classify all 18 universal three-gate preparation words out of 27.
   - title: How many CNOT gates does it take to generate a three-qubit state?
     authors:
       - Marko Žnidarič
@@ -55,43 +55,60 @@ sources:
     author_endorsement: not-contacted
     note: Complex states. Three gates prepare every state and four convert between any two. Journal version, under the title Optimal number of controlled-NOT gates to generate a three-qubit state, doi:10.1103/PhysRevA.77.032320.
   - title: Quantum circuit for three-qubit random states
+    authors:
+      - Olivier Giraud
+      - Marko Žnidarič
+      - Bertrand Georgeot
     id: arXiv:0903.4109
     type: paper
     location: https://arxiv.org/abs/0903.4109
     relationship: background
     author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch.
+    note: Background. A circuit of three CNOT gates and fifteen single-qubit rotations generates random three-qubit states, with complex amplitudes. Journal version doi:10.1103/PhysRevA.80.042309.
   - title: Quantum-state preparation with universal gate decompositions
+    authors:
+      - Martin Plesch
+      - Časlav Brukner
     id: arXiv:1003.5760
     type: paper
     location: https://arxiv.org/abs/1003.5760
     relationship: background
     author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch.
+    note: Background. Circuits that prepare arbitrary states of n qubits from decompositions of general unitary gates into CNOT gates and single-qubit rotations. Journal version doi:10.1103/PhysRevA.83.032302.
   - title: Geometric local invariants and pure three-qubit states
+    authors:
+      - Mark S. Williamson
+      - Marie Ericsson
+      - Markus Johansson
+      - Erik Sjöqvist
+      - Anthony Sudbery
+      - Vlatko Vedral
+      - William K. Wootters
     id: arXiv:1102.4222
     type: paper
     location: https://arxiv.org/abs/1102.4222
     relationship: background
     author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch.
+    note: Background. Local SU(2) and SL(2,C) invariants of pure three-qubit states, for a larger local group than the real rotations used here. Journal version doi:10.1103/PhysRevA.83.062308.
   - title: Decomposition of orthogonal matrix and synthesis of two-qubit and three-qubit orthogonal gates
+    authors:
+      - Hai-Rui Wei
+      - Yao-Min Di
     id: arXiv:1203.0722
     type: paper
     location: https://arxiv.org/abs/1203.0722
     relationship: background
     author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch.
-    authors:
-      - Wei
-      - Di
+    note: Cited in the paper, which uses its factorization of SO(4), the two-qubit orthogonal gates of determinant one, with at most two CNOT gates and six Ry rotations. Journal version in Quantum Information and Computation 12 (2012), 262-270.
   - title: The rebit three-tangle and its relation to two-qubit entanglement
+    authors:
+      - William K. Wootters
     id: arXiv:1402.2219
     type: paper
     location: https://arxiv.org/abs/1402.2219
     relationship: background
     author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch.
+    note: Background. The three-tangle of three rebits, the real-amplitude analogue of three qubits. Journal version doi:10.1088/1751-8113/47/42/424037.
   - title: Quantum circuits for isometries
     authors:
       - Raban Iten
@@ -106,61 +123,88 @@ sources:
     author_endorsement: not-contacted
     note: Two controlled-NOT gates suffice for an isometry from one qubit to two. Journal version doi:10.1103/PhysRevA.93.032318.
   - title: On Local Unitary Equivalence of Two and Three-qubit States
+    authors:
+      - Bao-Zhi Sun
+      - Shao-Ming Fei
+      - Zhi-Xi Wang
     id: arXiv:1707.03934
     type: paper
     location: https://arxiv.org/abs/1707.03934
     relationship: background
     author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch.
+    note: Background. Invariants that decide local unitary equivalence of two-qubit mixed states and of some three-qubit mixed states, under a larger local group than here. Journal version doi:10.1038/s41598-017-04717-2.
   - title: Entanglement types for two-qubit states with real amplitudes
+    authors:
+      - Oscar Perdomo
+      - Vicente Leyton-Ortega
+      - Alejandro Perdomo-Ortiz
     id: arXiv:1903.01940
     type: paper
     location: https://arxiv.org/abs/1903.01940
     relationship: background
     author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch.
+    note: Cited in the paper for real two-qubit states, where one gate suffices between any two.
   - title: Partition of 3-qubits using local gates
+    authors:
+      - Oscar Perdomo
     id: arXiv:1904.01999
     type: paper
     location: https://arxiv.org/abs/1904.01999
     relationship: background
     author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch.
+    note: Cited in the paper. For the real three-qubit Clifford states with real Clifford local gates the largest distance is three, on a line and with all pairs.
   - title: Four qubits generated by Clifford gates
+    authors:
+      - Frederic Latour
+      - Oscar Perdomo
     id: arXiv:2004.08720
     type: paper
     location: https://arxiv.org/abs/2004.08720
     relationship: background
     author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch.
+    note: Background. The 293760 four-qubit Clifford states, any two of which are connected with local gates and at most three CNOT gates.
   - title: Controlled not connectivity in the Clifford group
+    authors:
+      - Oscar Perdomo
+      - Reilly Ratcliffe
     id: arXiv:2008.04714
     type: paper
     location: https://arxiv.org/abs/2008.04714
     relationship: background
     author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch.
+    note: Background. The 20 orbits of the two-qubit Clifford group under local Clifford gates.
   - title: Five-qubit states generated by Clifford gates
+    authors:
+      - Frederic Latour
+      - Oscar Perdomo
     id: arXiv:2210.17034
     type: paper
     location: https://arxiv.org/abs/2210.17034
     relationship: background
     author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch.
+    note: Background. The 19388160 five-qubit Clifford states and the action of controlled-Z gates on them.
   - title: Preparing general mixed quantum states on quantum computers
+    authors:
+      - Lucas Friedrich
+      - Douglas F. Pinto
+      - Diego S. Starke
+      - Jonas Maziero
     id: arXiv:2402.04212
     type: paper
     location: https://arxiv.org/abs/2402.04212
     relationship: background
     author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch. Journal version doi:10.1007/s11128-026-05299-7.
+    note: Background. A modular algorithm for preparing general mixed states on quantum computers. Journal version doi:10.1007/s11128-026-05299-7.
   - title: Quantum phase estimation with optimal confidence interval using three control qubits
+    authors:
+      - Kaur Kristjuhan
+      - Dominic W. Berry
     id: arXiv:2601.16474
     type: paper
     location: https://arxiv.org/abs/2601.16474
     relationship: background
     author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch. Journal version doi:10.22331/q-2026-08-19-2193.
+    note: Background. Phase estimation whose control state is prepared by a sequence of simple three-qubit operations. Journal version doi:10.22331/q-2026-08-19-2193.
   - title: 'Three-qubit-state preparation: Classification and explicit circuits'
     id: arXiv:2603.00845
     authors:
@@ -172,54 +216,76 @@ sources:
     author_endorsement: not-contacted
     note: Preparation circuits for five types of complex three-qubit states. Journal version doi:10.1103/5bw6-339b.
   - title: On local invariants of pure three-qubit states
+    authors:
+      - Anthony Sudbery
     id: arXiv:quant-ph/0001116
     type: paper
     location: https://arxiv.org/abs/quant-ph/0001116
     relationship: background
     author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch.
+    note: Background. Polynomial invariants of pure three-qubit states under local unitary transformations. Journal version doi:10.1088/0305-4470/34/3/323.
   - title: Generalized Schmidt Decomposition and Classification of Three-Quantum-Bit States
+    authors:
+      - A. Acín
+      - A. Andrianov
+      - L. Costa
+      - E. Jané
+      - J. I. Latorre
+      - R. Tarrach
     id: arXiv:quant-ph/0003050
     type: paper
     location: https://arxiv.org/abs/quant-ph/0003050
     relationship: background
     author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch.
+    note: Background. A canonical form of pure three-qubit states with five product terms under local unitary transformations. Journal version doi:10.1103/PhysRevLett.85.1560.
   - title: LU transformation invariant operators and LU transformation invariant
+    authors:
+      - Xin-wei Zha
+      - Chun-min Zhang
     id: arXiv:quant-ph/0702046
     type: paper
     location: https://arxiv.org/abs/quant-ph/0702046
     relationship: background
     author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch.
+    note: Background. Operators that give local unitary and SLOCC invariants of multi-qubit states.
   - title: 'Quantum Computation and Quantum Information: 10th Anniversary Edition'
+    authors:
+      - Michael A. Nielsen
+      - Isaac L. Chuang
     id: doi:10.1017/cbo9780511976667
     type: book
     location: https://doi.org/10.1017/cbo9780511976667
     relationship: background
     author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch.
+    note: Background textbook on quantum circuits, including the universality of single-qubit and CNOT gates (Section 4.5.2).
   - title: Canonical representation of three-qubit states with real amplitudes
+    authors:
+      - Oscar Perdomo
     id: doi:10.1088/1751-8121/ac2e27
     type: paper
     location: https://doi.org/10.1088/1751-8121/ac2e27
     relationship: background
     author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch. Preprint arXiv:2012.14031.
+    note: Cited in the paper, which takes from it the open question whether any two three-qubit states are connected with local gates and at most three CZ gates. It shows that three rotations bring every real three-qubit state to five real coefficients. Preprint arXiv:2012.14031, under the title Schmidt representation of 3-qubits with real amplitudes.
   - title: Clifford 3-qubit states
+    authors:
+      - Oscar Perdomo
     id: doi:10.1142/s0219749920500045
     type: paper
     location: https://doi.org/10.1142/s0219749920500045
     relationship: background
     author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch.
+    note: Background. The 8640 three-qubit Clifford states, their five orbits under local Clifford gates, and the real Clifford states. Its abstract treats the same sets of states as arXiv:1904.01999 above, under another title.
   - title: A Unified Benchmark for Exact Dense Quantum State Preparation
+    authors:
+      - Alexis A. Gomez
+      - Artyom M. Grigoryan
     id: doi:10.3390/info17111148
     type: paper
     location: https://doi.org/10.3390/info17111148
     relationship: background
     author_endorsement: not-contacted
-    note: Background prior-work reference surfaced in litsearch.
+    note: Background. A benchmark of methods for the exact preparation of dense n-qubit states, among them a synthesis for real amplitudes.
   - title: A novel approach to state-to-state transformation in quantum computing
     authors:
       - Artyom M. Grigoryan
@@ -256,12 +322,12 @@ sources:
 lean:
   version: leanprover/lean4:v4.35.0
   mathlib_version: v4.35.0
-  target: Arxiv220103724Preparation3Qubit
+  target: ThreeGatesForRealThreeQubitConversion
   challenge_file: Challenge.lean
   solution_file: Solution.lean
   comparator_config: comparator.json
-  verify_file: Arxiv220103724Preparation3Qubit/Verify.lean
-  sanity_file: Arxiv220103724Preparation3Qubit/Sanity.lean
+  verify_file: ThreeGatesForRealThreeQubitConversion/Verify.lean
+  sanity_file: ThreeGatesForRealThreeQubitConversion/Sanity.lean
 verification:
   status: verified
   compared_theorems: 13
@@ -299,7 +365,7 @@ review:
   status: unchecked
   reviewers: []
 alignment:
-  namespace: Arxiv220103724Preparation3Qubit
+  namespace: ThreeGatesForRealThreeQubitConversion
   theorems:
     - name: real_line_conversion
       informal: Every pair of signed real unit tensors admits conversion on each prescribed line with at most three CZs. No word of length at most two sends 000 to W even with unrestricted edges.

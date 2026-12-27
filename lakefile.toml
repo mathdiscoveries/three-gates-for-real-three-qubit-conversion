@@ -1,6 +1,6 @@
-name = "Arxiv220103724Preparation3Qubit"
+name = "ThreeGatesForRealThreeQubitConversion"
 version = "0.1.0"
-defaultTargets = ["Arxiv220103724Preparation3Qubit", "Challenge", "Solution"]
+defaultTargets = ["ThreeGatesForRealThreeQubitConversion", "Challenge", "Solution"]
 
 [leanOptions]
 autoImplicit = false
@@ -12,7 +12,7 @@ scope = "leanprover-community"
 rev = "v4.35.0"
 
 [[lean_lib]]
-name = "Arxiv220103724Preparation3Qubit"
+name = "ThreeGatesForRealThreeQubitConversion"
 
 [[lean_lib]]
 name = "Challenge"

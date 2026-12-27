@@ -111,7 +111,7 @@
    "configFile": "lakefile.toml"
   }
  ],
- "name": "Arxiv220103724Preparation3Qubit",
+ "name": "ThreeGatesForRealThreeQubitConversion",
  "lakeDir": ".lake",
  "fixedToolchain": false
 }

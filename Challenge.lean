@@ -23,7 +23,7 @@ which qubits a formula addresses. The circuit has no relabeling operation.
 
 @[expose] public section
 
-namespace Arxiv220103724Preparation3Qubit
+namespace ThreeGatesForRealThreeQubitConversion
 
 open Matrix
 open scoped Kronecker
@@ -350,4 +350,4 @@ theorem preparation_words :
 
 end
 
-end Arxiv220103724Preparation3Qubit
+end ThreeGatesForRealThreeQubitConversion
