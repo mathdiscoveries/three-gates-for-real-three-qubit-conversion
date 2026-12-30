@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
 version: v0.4
 project:
-  name: Three controlled-Z gates are optimal for converting between real three-qubit states on a line
+  name: "Three gates for real three-qubit conversion"
   description: For each labeled line and each ordered pair of real three-qubit unit vectors, single-qubit rotations and at most three controlled-Z gates give exact equality including sign. The gate order may depend on the pair. Conversion from 000 to W requires three gates even with all pairs available. The formalization also gives exact tests for shorter words and classifies the 18 universal three-gate preparation words out of 27. That classification follows from results of an earlier note led by J.-P. Bruneton. Lean proves all 13 compared statements. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/three-gates-for-real-three-qubit-conversion
   authors:
     - Tyler B. Hughes
@@ -14,7 +14,7 @@ classification:
   msc2020:
     - 81P68
 sources:
-  - title: Three controlled-Z gates are optimal for converting between real three-qubit states on a line
+  - title: "Three gates for real three-qubit conversion"
     authors:
       - Tyler B. Hughes
     id: "https://doi.org/10.5281/zenodo.25615015"
